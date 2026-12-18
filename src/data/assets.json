@@ -1,0 +1,402 @@
+[
+ {
+  "file": "/silhouettes/people/human-male-front.svg",
+  "silhouette": "human-male-front",
+  "title": "Adult man (front view)",
+  "author": "ScaleScope (traced from project source artwork)",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-12",
+  "notes": "Vectorised with png2svg (scripts/png-to-svg.py, alpha mask + potrace) from the project's human figure renders in assets/source/people, then normalised to a 1000-unit height. Pipeline: scripts/build-figures.py (pnpm figures)."
+ },
+ {
+  "file": "/silhouettes/people/human-female-front.svg",
+  "silhouette": "human-female-front",
+  "title": "Adult woman (front view)",
+  "author": "ScaleScope (traced from project source artwork)",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-12",
+  "notes": "Vectorised with png2svg (scripts/png-to-svg.py, alpha mask + potrace) from the project's human figure renders in assets/source/people, then normalised to a 1000-unit height. Pipeline: scripts/build-figures.py (pnpm figures)."
+ },
+ {
+  "file": "/silhouettes/people/human-neutral-front.svg",
+  "silhouette": "human-neutral-front",
+  "title": "Adult (front view)",
+  "author": "ScaleScope (traced from project source artwork)",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-12",
+  "notes": "Vectorised with png2svg (scripts/png-to-svg.py, alpha mask + potrace) from the project's human figure renders in assets/source/people, then normalised to a 1000-unit height. Pipeline: scripts/build-figures.py (pnpm figures)."
+ },
+ {
+  "file": "/silhouettes/people/human-child-front.svg",
+  "silhouette": "human-child-front",
+  "title": "Child (front view)",
+  "author": "ScaleScope (traced from project source artwork)",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-12",
+  "notes": "Vectorised with png2svg (scripts/png-to-svg.py, alpha mask + potrace) from the project's human figure renders in assets/source/people, then normalised to a 1000-unit height. Pipeline: scripts/build-figures.py (pnpm figures)."
+ },
+ {
+  "file": "/silhouettes/animals/giraffe-side.svg",
+  "silhouette": "giraffe-side",
+  "title": "Giraffe (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/elephant-side.svg",
+  "silhouette": "elephant-side",
+  "title": "Elephant (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/rhino-side.svg",
+  "silhouette": "rhino-side",
+  "title": "Rhinoceros (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/hippo-side.svg",
+  "silhouette": "hippo-side",
+  "title": "Hippopotamus (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/lion-side.svg",
+  "silhouette": "lion-side",
+  "title": "Lion (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/bigcat-side.svg",
+  "silhouette": "bigcat-side",
+  "title": "Large cat (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/bear-side.svg",
+  "silhouette": "bear-side",
+  "title": "Bear (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/wolf-side.svg",
+  "silhouette": "wolf-side",
+  "title": "Wolf (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/dog-side.svg",
+  "silhouette": "dog-side",
+  "title": "Dog (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/horse-side.svg",
+  "silhouette": "horse-side",
+  "title": "Horse (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/cattle-side.svg",
+  "silhouette": "cattle-side",
+  "title": "Cattle (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/bison-side.svg",
+  "silhouette": "bison-side",
+  "title": "Bison (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/deer-side.svg",
+  "silhouette": "deer-side",
+  "title": "Deer (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/pig-side.svg",
+  "silhouette": "pig-side",
+  "title": "Pig (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/sheep-side.svg",
+  "silhouette": "sheep-side",
+  "title": "Sheep (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/kangaroo-side.svg",
+  "silhouette": "kangaroo-side",
+  "title": "Kangaroo (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/gorilla-side.svg",
+  "silhouette": "gorilla-side",
+  "title": "Gorilla (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/monkey-side.svg",
+  "silhouette": "monkey-side",
+  "title": "Ape (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/whale-side.svg",
+  "silhouette": "whale-side",
+  "title": "Baleen whale (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/dolphin-side.svg",
+  "silhouette": "dolphin-side",
+  "title": "Dolphin (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/shark-side.svg",
+  "silhouette": "shark-side",
+  "title": "Shark (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/manta-side.svg",
+  "silhouette": "manta-side",
+  "title": "Manta ray (top view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/turtle-side.svg",
+  "silhouette": "turtle-side",
+  "title": "Sea turtle (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/seal-side.svg",
+  "silhouette": "seal-side",
+  "title": "Seal (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/ostrich-side.svg",
+  "silhouette": "ostrich-side",
+  "title": "Ostrich (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/eagle-soaring.svg",
+  "silhouette": "eagle-soaring",
+  "title": "Eagle (wings spread)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/penguin-front.svg",
+  "silhouette": "penguin-front",
+  "title": "Penguin (front view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/swan-side.svg",
+  "silhouette": "swan-side",
+  "title": "Swan (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/crocodile-side.svg",
+  "silhouette": "crocodile-side",
+  "title": "Crocodile (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/animals/snake-side.svg",
+  "silhouette": "snake-side",
+  "title": "Snake (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/dinosaurs/trex-side.svg",
+  "silhouette": "trex-side",
+  "title": "Tyrannosaurus (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/dinosaurs/raptor-side.svg",
+  "silhouette": "raptor-side",
+  "title": "Dromaeosaur (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/dinosaurs/triceratops-side.svg",
+  "silhouette": "triceratops-side",
+  "title": "Triceratops (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/dinosaurs/sauropod-side.svg",
+  "silhouette": "sauropod-side",
+  "title": "Sauropod (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/dinosaurs/stegosaurus-side.svg",
+  "silhouette": "stegosaurus-side",
+  "title": "Stegosaurus (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ },
+ {
+  "file": "/silhouettes/dinosaurs/ankylosaurus-side.svg",
+  "silhouette": "ankylosaurus-side",
+  "title": "Ankylosaurus (side view)",
+  "author": "ScaleScope",
+  "license": "CC0 1.0 (original work)",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "created_at": "2026-12-11",
+  "notes": "Generated from the ScaleScope parametric silhouette library."
+ }
+]

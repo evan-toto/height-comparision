@@ -1,0 +1,3532 @@
+[
+ {
+  "id": "animal-african-elephant",
+  "slug": "african-elephant",
+  "name": "African Elephant",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "elephant-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 320,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 300,
+    "max_value": 340
+   },
+   {
+    "dimension": "height",
+    "value": 330,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 300,
+    "max_value": 350
+   },
+   {
+    "dimension": "body_length",
+    "value": 600,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 550,
+    "max_value": 650
+   },
+   {
+    "dimension": "total_length",
+    "value": 650,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 600,
+    "max_value": 700
+   },
+   {
+    "dimension": "weight",
+    "value": 6000,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-african-elephant",
+    "name": "Wikipedia — African Elephant",
+    "url": "https://en.wikipedia.org/wiki/African_bush_elephant",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The african elephant measures about 320 cm in shoulder height, or 10′ 6″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "It is the largest living land animal, and its shoulder height overlaps with the tallest recorded giraffes only at the extreme end of the range."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "African Elephant Size: Height, Length and Weight",
+   "description": "How big is the african elephant? Typical adult shoulder height 320 cm (10′ 6″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-asian-elephant",
+  "slug": "asian-elephant",
+  "name": "Asian Elephant",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "elephant-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 275,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 250,
+    "max_value": 300
+   },
+   {
+    "dimension": "height",
+    "value": 290,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 260,
+    "max_value": 310
+   },
+   {
+    "dimension": "body_length",
+    "value": 550,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 500,
+    "max_value": 600
+   },
+   {
+    "dimension": "weight",
+    "value": 4000,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-asian-elephant",
+    "name": "Wikipedia — Asian Elephant",
+    "url": "https://en.wikipedia.org/wiki/Asian_elephant",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The asian elephant measures about 275 cm in shoulder height, or 9′ 0″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Asian Elephant Size: Height, Length and Weight",
+   "description": "How big is the asian elephant? Typical adult shoulder height 275 cm (9′ 0″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-white-rhinoceros",
+  "slug": "white-rhinoceros",
+  "name": "White Rhinoceros",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "rhino-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 180,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 170,
+    "max_value": 186
+   },
+   {
+    "dimension": "body_length",
+    "value": 380,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 340,
+    "max_value": 420
+   },
+   {
+    "dimension": "weight",
+    "value": 2300,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-white-rhinoceros",
+    "name": "Wikipedia — White Rhinoceros",
+    "url": "https://en.wikipedia.org/wiki/White_rhinoceros",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The white rhinoceros measures about 180 cm in shoulder height, or 5′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "It is the largest of the five rhinoceros species, and its shoulder height is roughly half that of an African elephant."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "White Rhinoceros Size: Height, Length and Weight",
+   "description": "How big is the white rhinoceros? Typical adult shoulder height 180 cm (5′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-black-rhinoceros",
+  "slug": "black-rhinoceros",
+  "name": "Black Rhinoceros",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "rhino-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 160,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 140,
+    "max_value": 170
+   },
+   {
+    "dimension": "body_length",
+    "value": 330,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 300,
+    "max_value": 360
+   },
+   {
+    "dimension": "weight",
+    "value": 1400,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-black-rhinoceros",
+    "name": "Wikipedia — Black Rhinoceros",
+    "url": "https://en.wikipedia.org/wiki/Black_rhinoceros",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The black rhinoceros measures about 160 cm in shoulder height, or 5′ 3″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Black Rhinoceros Size: Height, Length and Weight",
+   "description": "How big is the black rhinoceros? Typical adult shoulder height 160 cm (5′ 3″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-hippopotamus",
+  "slug": "hippopotamus",
+  "name": "Hippopotamus",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "hippo-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 150,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 140,
+    "max_value": 165
+   },
+   {
+    "dimension": "body_length",
+    "value": 400,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 350,
+    "max_value": 450
+   },
+   {
+    "dimension": "weight",
+    "value": 1500,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-hippopotamus",
+    "name": "Wikipedia — Hippopotamus",
+    "url": "https://en.wikipedia.org/wiki/Hippopotamus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The hippopotamus measures about 150 cm in shoulder height, or 4′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "Its shoulder height is modest, but its body length and mass put it among the heaviest land mammals after elephants and rhinos."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Hippopotamus Size: Height, Length and Weight",
+   "description": "How big is the hippopotamus? Typical adult shoulder height 150 cm (4′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-giraffe",
+  "slug": "giraffe",
+  "name": "Giraffe",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "giraffe-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 300,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 250,
+    "max_value": 350
+   },
+   {
+    "dimension": "height",
+    "value": 500,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 450,
+    "max_value": 570
+   },
+   {
+    "dimension": "body_length",
+    "value": 380,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 350,
+    "max_value": 420
+   },
+   {
+    "dimension": "weight",
+    "value": 1200,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-giraffe",
+    "name": "Wikipedia — Giraffe",
+    "url": "https://en.wikipedia.org/wiki/Giraffe",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The giraffe measures about 300 cm in shoulder height, or 9′ 10″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The giraffe is the tallest living animal: its shoulder height is already taller than an elephant, and the neck adds roughly two more metres.",
+    "Males are typically 50–100 cm taller than females, which matters when comparing a single headline figure."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Giraffe Size: Height, Length and Weight",
+   "description": "How big is the giraffe? Typical adult shoulder height 300 cm (9′ 10″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-lion",
+  "slug": "lion",
+  "name": "Lion",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "lion-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 120,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 110,
+    "max_value": 130
+   },
+   {
+    "dimension": "body_length",
+    "value": 190,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 170,
+    "max_value": 210
+   },
+   {
+    "dimension": "total_length",
+    "value": 280,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 250,
+    "max_value": 320
+   },
+   {
+    "dimension": "weight",
+    "value": 190,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-lion",
+    "name": "Wikipedia — Lion",
+    "url": "https://en.wikipedia.org/wiki/Lion",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The lion measures about 120 cm in shoulder height, or 3′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "A male lion's shoulder height is close to an adult human's, but its body length is more than double a person's shoulder width.",
+    "Males are noticeably larger than females, and the mane makes the head look higher than the shoulder line."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Lion Size: Height, Length and Weight",
+   "description": "How big is the lion? Typical adult shoulder height 120 cm (3′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-tiger",
+  "slug": "tiger",
+  "name": "Tiger",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "bigcat-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 100,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 90,
+    "max_value": 110
+   },
+   {
+    "dimension": "body_length",
+    "value": 190,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 170,
+    "max_value": 210
+   },
+   {
+    "dimension": "total_length",
+    "value": 310,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 280,
+    "max_value": 340
+   },
+   {
+    "dimension": "weight",
+    "value": 220,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-tiger",
+    "name": "Wikipedia — Tiger",
+    "url": "https://en.wikipedia.org/wiki/Tiger",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The tiger measures about 100 cm in shoulder height, or 3′ 3″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The tiger is the largest living cat by body mass, yet its shoulder height is lower than a lion's because of its longer, lower build."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Tiger Size: Height, Length and Weight",
+   "description": "How big is the tiger? Typical adult shoulder height 100 cm (3′ 3″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-leopard",
+  "slug": "leopard",
+  "name": "Leopard",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "bigcat-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 70,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 60,
+    "max_value": 80
+   },
+   {
+    "dimension": "body_length",
+    "value": 130,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 110,
+    "max_value": 150
+   },
+   {
+    "dimension": "total_length",
+    "value": 200,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 180,
+    "max_value": 230
+   },
+   {
+    "dimension": "weight",
+    "value": 60,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-leopard",
+    "name": "Wikipedia — Leopard",
+    "url": "https://en.wikipedia.org/wiki/Leopard",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The leopard measures about 70 cm in shoulder height, or 2′ 4″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Leopard Size: Height, Length and Weight",
+   "description": "How big is the leopard? Typical adult shoulder height 70 cm (2′ 4″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-cheetah",
+  "slug": "cheetah",
+  "name": "Cheetah",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "bigcat-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 85,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 80,
+    "max_value": 94
+   },
+   {
+    "dimension": "body_length",
+    "value": 130,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 112,
+    "max_value": 150
+   },
+   {
+    "dimension": "total_length",
+    "value": 200,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 180,
+    "max_value": 220
+   },
+   {
+    "dimension": "weight",
+    "value": 55,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-cheetah",
+    "name": "Wikipedia — Cheetah",
+    "url": "https://en.wikipedia.org/wiki/Cheetah",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The cheetah measures about 85 cm in shoulder height, or 2′ 9″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The cheetah is taller at the shoulder than a leopard but lighter, with a narrow body built for short bursts of speed."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Cheetah Size: Height, Length and Weight",
+   "description": "How big is the cheetah? Typical adult shoulder height 85 cm (2′ 9″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-jaguar",
+  "slug": "jaguar",
+  "name": "Jaguar",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "bigcat-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 75,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 68,
+    "max_value": 80
+   },
+   {
+    "dimension": "body_length",
+    "value": 160,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 140,
+    "max_value": 180
+   },
+   {
+    "dimension": "total_length",
+    "value": 240,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 210,
+    "max_value": 270
+   },
+   {
+    "dimension": "weight",
+    "value": 95,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-jaguar",
+    "name": "Wikipedia — Jaguar",
+    "url": "https://en.wikipedia.org/wiki/Jaguar",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The jaguar measures about 75 cm in shoulder height, or 2′ 6″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Jaguar Size: Height, Length and Weight",
+   "description": "How big is the jaguar? Typical adult shoulder height 75 cm (2′ 6″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-cougar",
+  "slug": "cougar",
+  "name": "Cougar",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "bigcat-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 70,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 60,
+    "max_value": 80
+   },
+   {
+    "dimension": "body_length",
+    "value": 140,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 120,
+    "max_value": 160
+   },
+   {
+    "dimension": "total_length",
+    "value": 220,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 200,
+    "max_value": 240
+   },
+   {
+    "dimension": "weight",
+    "value": 65,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-cougar",
+    "name": "Wikipedia — Cougar",
+    "url": "https://en.wikipedia.org/wiki/Cougar",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The cougar measures about 70 cm in shoulder height, or 2′ 4″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Cougar Size: Height, Length and Weight",
+   "description": "How big is the cougar? Typical adult shoulder height 70 cm (2′ 4″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-brown-bear",
+  "slug": "brown-bear",
+  "name": "Brown Bear",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "bear-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 130,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 100,
+    "max_value": 150
+   },
+   {
+    "dimension": "height",
+    "value": 250,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 200,
+    "max_value": 300
+   },
+   {
+    "dimension": "body_length",
+    "value": 220,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 180,
+    "max_value": 250
+   },
+   {
+    "dimension": "weight",
+    "value": 350,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-brown-bear",
+    "name": "Wikipedia — Brown Bear",
+    "url": "https://en.wikipedia.org/wiki/Brown_bear",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The brown bear measures about 130 cm in shoulder height, or 4′ 3″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "Shoulder height is the fair comparison for a brown bear: standing on its hind legs it can reach 2.5 m, but that is a different posture, not a different animal."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Brown Bear Size: Height, Length and Weight",
+   "description": "How big is the brown bear? Typical adult shoulder height 130 cm (4′ 3″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-polar-bear",
+  "slug": "polar-bear",
+  "name": "Polar Bear",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "bear-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 150,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 130,
+    "max_value": 160
+   },
+   {
+    "dimension": "height",
+    "value": 300,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 250,
+    "max_value": 340
+   },
+   {
+    "dimension": "body_length",
+    "value": 250,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 220,
+    "max_value": 260
+   },
+   {
+    "dimension": "weight",
+    "value": 450,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-polar-bear",
+    "name": "Wikipedia — Polar Bear",
+    "url": "https://en.wikipedia.org/wiki/Polar_bear",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The polar bear measures about 150 cm in shoulder height, or 4′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The polar bear is the largest living land carnivore by mass, and its shoulder height exceeds a brown bear's by around 20 cm."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Polar Bear Size: Height, Length and Weight",
+   "description": "How big is the polar bear? Typical adult shoulder height 150 cm (4′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-american-black-bear",
+  "slug": "american-black-bear",
+  "name": "American Black Bear",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "bear-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 90,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 80,
+    "max_value": 100
+   },
+   {
+    "dimension": "body_length",
+    "value": 160,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 140,
+    "max_value": 180
+   },
+   {
+    "dimension": "weight",
+    "value": 150,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-american-black-bear",
+    "name": "Wikipedia — American Black Bear",
+    "url": "https://en.wikipedia.org/wiki/American_black_bear",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The american black bear measures about 90 cm in shoulder height, or 2′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "American Black Bear Size: Height, Length and Weight",
+   "description": "How big is the american black bear? Typical adult shoulder height 90 cm (2′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-giant-panda",
+  "slug": "giant-panda",
+  "name": "Giant Panda",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "bear-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 75,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 65,
+    "max_value": 85
+   },
+   {
+    "dimension": "height",
+    "value": 150,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 120,
+    "max_value": 180
+   },
+   {
+    "dimension": "body_length",
+    "value": 150,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 120,
+    "max_value": 180
+   },
+   {
+    "dimension": "weight",
+    "value": 110,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-giant-panda",
+    "name": "Wikipedia — Giant Panda",
+    "url": "https://en.wikipedia.org/wiki/Giant_panda",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The giant panda measures about 75 cm in shoulder height, or 2′ 6″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Giant Panda Size: Height, Length and Weight",
+   "description": "How big is the giant panda? Typical adult shoulder height 75 cm (2′ 6″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-gray-wolf",
+  "slug": "gray-wolf",
+  "name": "Gray Wolf",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "wolf-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 80,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 66,
+    "max_value": 85
+   },
+   {
+    "dimension": "body_length",
+    "value": 120,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 105,
+    "max_value": 140
+   },
+   {
+    "dimension": "total_length",
+    "value": 160,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 140,
+    "max_value": 180
+   },
+   {
+    "dimension": "weight",
+    "value": 40,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-gray-wolf",
+    "name": "Wikipedia — Gray Wolf",
+    "url": "https://en.wikipedia.org/wiki/Wolf",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The gray wolf measures about 80 cm in shoulder height, or 2′ 7″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The gray wolf is the largest wild member of the dog family, standing about 23 cm taller at the shoulder than a Labrador."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Gray Wolf Size: Height, Length and Weight",
+   "description": "How big is the gray wolf? Typical adult shoulder height 80 cm (2′ 7″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-coyote",
+  "slug": "coyote",
+  "name": "Coyote",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "wolf-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 60,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 58,
+    "max_value": 66
+   },
+   {
+    "dimension": "body_length",
+    "value": 90,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 75,
+    "max_value": 100
+   },
+   {
+    "dimension": "total_length",
+    "value": 130,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 110,
+    "max_value": 150
+   },
+   {
+    "dimension": "weight",
+    "value": 15,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-coyote",
+    "name": "Wikipedia — Coyote",
+    "url": "https://en.wikipedia.org/wiki/Coyote",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The coyote measures about 60 cm in shoulder height, or 2′ 0″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Coyote Size: Height, Length and Weight",
+   "description": "How big is the coyote? Typical adult shoulder height 60 cm (2′ 0″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-red-fox",
+  "slug": "red-fox",
+  "name": "Red Fox",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "wolf-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 40,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 35,
+    "max_value": 45
+   },
+   {
+    "dimension": "body_length",
+    "value": 70,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 62,
+    "max_value": 75
+   },
+   {
+    "dimension": "total_length",
+    "value": 110,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 90,
+    "max_value": 120
+   },
+   {
+    "dimension": "weight",
+    "value": 7,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-red-fox",
+    "name": "Wikipedia — Red Fox",
+    "url": "https://en.wikipedia.org/wiki/Red_fox",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The red fox measures about 40 cm in shoulder height, or 1′ 4″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Red Fox Size: Height, Length and Weight",
+   "description": "How big is the red fox? Typical adult shoulder height 40 cm (1′ 4″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-labrador-retriever",
+  "slug": "labrador-retriever",
+  "name": "Labrador Retriever",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "dog-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 57,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 54,
+    "max_value": 60
+   },
+   {
+    "dimension": "body_length",
+    "value": 90,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 80,
+    "max_value": 100
+   },
+   {
+    "dimension": "total_length",
+    "value": 110,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 100,
+    "max_value": 120
+   },
+   {
+    "dimension": "weight",
+    "value": 32,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-labrador-retriever",
+    "name": "Wikipedia — Labrador Retriever",
+    "url": "https://en.wikipedia.org/wiki/Labrador_Retriever",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The labrador retriever measures about 57 cm in shoulder height, or 1′ 10″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "Breed standards set the Labrador's height at the withers, which is why dog heights are quoted as shoulder height rather than head height."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Labrador Retriever Size: Height, Length and Weight",
+   "description": "How big is the labrador retriever? Typical adult shoulder height 57 cm (1′ 10″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-domestic-cat",
+  "slug": "domestic-cat",
+  "name": "Domestic Cat",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "dog-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 25,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 23,
+    "max_value": 28
+   },
+   {
+    "dimension": "body_length",
+    "value": 46,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 40,
+    "max_value": 52
+   },
+   {
+    "dimension": "total_length",
+    "value": 76,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 70,
+    "max_value": 85
+   },
+   {
+    "dimension": "weight",
+    "value": 4.5,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-domestic-cat",
+    "name": "Wikipedia — Domestic Cat",
+    "url": "https://en.wikipedia.org/wiki/Cat",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The domestic cat measures about 25 cm in shoulder height, or 0′ 10″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Domestic Cat Size: Height, Length and Weight",
+   "description": "How big is the domestic cat? Typical adult shoulder height 25 cm (0′ 10″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-horse",
+  "slug": "horse",
+  "name": "Horse",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "horse-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 160,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 150,
+    "max_value": 175
+   },
+   {
+    "dimension": "body_length",
+    "value": 240,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 220,
+    "max_value": 260
+   },
+   {
+    "dimension": "weight",
+    "value": 500,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-horse",
+    "name": "Wikipedia — Horse",
+    "url": "https://en.wikipedia.org/wiki/Horse",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The horse measures about 160 cm in shoulder height, or 5′ 3″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "Horses are measured in hands at the withers: 160 cm is just under 15.3 hands. A horse's head is typically 60–70 cm above its shoulder."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Horse Size: Height, Length and Weight",
+   "description": "How big is the horse? Typical adult shoulder height 160 cm (5′ 3″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-donkey",
+  "slug": "donkey",
+  "name": "Donkey",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "horse-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 120,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 100,
+    "max_value": 135
+   },
+   {
+    "dimension": "body_length",
+    "value": 160,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 140,
+    "max_value": 180
+   },
+   {
+    "dimension": "weight",
+    "value": 200,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-donkey",
+    "name": "Wikipedia — Donkey",
+    "url": "https://en.wikipedia.org/wiki/Donkey",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The donkey measures about 120 cm in shoulder height, or 3′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Donkey Size: Height, Length and Weight",
+   "description": "How big is the donkey? Typical adult shoulder height 120 cm (3′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-holstein-cattle",
+  "slug": "holstein-cattle",
+  "name": "Holstein Cow",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "cattle-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 150,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 140,
+    "max_value": 160
+   },
+   {
+    "dimension": "body_length",
+    "value": 250,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 230,
+    "max_value": 270
+   },
+   {
+    "dimension": "weight",
+    "value": 700,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-holstein-cattle",
+    "name": "Wikipedia — Holstein Cow",
+    "url": "https://en.wikipedia.org/wiki/Holstein_Friesian_cattle",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The holstein cow measures about 150 cm in shoulder height, or 4′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "Dairy cattle are measured at the withers, and a mature Holstein is roughly the same shoulder height as a horse but far heavier."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Holstein Cow Size: Height, Length and Weight",
+   "description": "How big is the holstein cow? Typical adult shoulder height 150 cm (4′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-domestic-pig",
+  "slug": "domestic-pig",
+  "name": "Domestic Pig",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "pig-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 90,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 70,
+    "max_value": 110
+   },
+   {
+    "dimension": "body_length",
+    "value": 150,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 130,
+    "max_value": 180
+   },
+   {
+    "dimension": "weight",
+    "value": 250,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-domestic-pig",
+    "name": "Wikipedia — Domestic Pig",
+    "url": "https://en.wikipedia.org/wiki/Pig",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The domestic pig measures about 90 cm in shoulder height, or 2′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Domestic Pig Size: Height, Length and Weight",
+   "description": "How big is the domestic pig? Typical adult shoulder height 90 cm (2′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-domestic-sheep",
+  "slug": "domestic-sheep",
+  "name": "Domestic Sheep",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "sheep-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 80,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 70,
+    "max_value": 90
+   },
+   {
+    "dimension": "body_length",
+    "value": 120,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 110,
+    "max_value": 140
+   },
+   {
+    "dimension": "weight",
+    "value": 80,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-domestic-sheep",
+    "name": "Wikipedia — Domestic Sheep",
+    "url": "https://en.wikipedia.org/wiki/Sheep",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The domestic sheep measures about 80 cm in shoulder height, or 2′ 7″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Domestic Sheep Size: Height, Length and Weight",
+   "description": "How big is the domestic sheep? Typical adult shoulder height 80 cm (2′ 7″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-domestic-goat",
+  "slug": "domestic-goat",
+  "name": "Domestic Goat",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "sheep-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 80,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 70,
+    "max_value": 90
+   },
+   {
+    "dimension": "body_length",
+    "value": 120,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 100,
+    "max_value": 140
+   },
+   {
+    "dimension": "weight",
+    "value": 70,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-domestic-goat",
+    "name": "Wikipedia — Domestic Goat",
+    "url": "https://en.wikipedia.org/wiki/Goat",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The domestic goat measures about 80 cm in shoulder height, or 2′ 7″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Domestic Goat Size: Height, Length and Weight",
+   "description": "How big is the domestic goat? Typical adult shoulder height 80 cm (2′ 7″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-american-bison",
+  "slug": "american-bison",
+  "name": "American Bison",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "bison-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 180,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 167,
+    "max_value": 200
+   },
+   {
+    "dimension": "body_length",
+    "value": 300,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 260,
+    "max_value": 340
+   },
+   {
+    "dimension": "weight",
+    "value": 900,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-american-bison",
+    "name": "Wikipedia — American Bison",
+    "url": "https://en.wikipedia.org/wiki/American_bison",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The american bison measures about 180 cm in shoulder height, or 5′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The bison's shoulder hump is its highest point, so shoulder height is a better measure than head height for this species."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "American Bison Size: Height, Length and Weight",
+   "description": "How big is the american bison? Typical adult shoulder height 180 cm (5′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-moose",
+  "slug": "moose",
+  "name": "Moose",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "deer-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 200,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 180,
+    "max_value": 210
+   },
+   {
+    "dimension": "body_length",
+    "value": 280,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 240,
+    "max_value": 310
+   },
+   {
+    "dimension": "weight",
+    "value": 500,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-moose",
+    "name": "Wikipedia — Moose",
+    "url": "https://en.wikipedia.org/wiki/Moose",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The moose measures about 200 cm in shoulder height, or 6′ 7″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The moose is the tallest living deer: at 200 cm at the shoulder it is taller than most horses, before the antlers are counted."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Moose Size: Height, Length and Weight",
+   "description": "How big is the moose? Typical adult shoulder height 200 cm (6′ 7″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-elk",
+  "slug": "elk",
+  "name": "Elk",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "deer-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 150,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 130,
+    "max_value": 170
+   },
+   {
+    "dimension": "body_length",
+    "value": 240,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 210,
+    "max_value": 270
+   },
+   {
+    "dimension": "weight",
+    "value": 320,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-elk",
+    "name": "Wikipedia — Elk",
+    "url": "https://en.wikipedia.org/wiki/Elk",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The elk measures about 150 cm in shoulder height, or 4′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Elk Size: Height, Length and Weight",
+   "description": "How big is the elk? Typical adult shoulder height 150 cm (4′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-white-tailed-deer",
+  "slug": "white-tailed-deer",
+  "name": "White-tailed Deer",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "deer-side",
+  "measurements": [
+   {
+    "dimension": "shoulder_height",
+    "value": 100,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 90,
+    "max_value": 110
+   },
+   {
+    "dimension": "body_length",
+    "value": 190,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 160,
+    "max_value": 220
+   },
+   {
+    "dimension": "weight",
+    "value": 90,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-white-tailed-deer",
+    "name": "Wikipedia — White-tailed Deer",
+    "url": "https://en.wikipedia.org/wiki/White-tailed_deer",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The white-tailed deer measures about 100 cm in shoulder height, or 3′ 3″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "White-tailed Deer Size: Height, Length and Weight",
+   "description": "How big is the white-tailed deer? Typical adult shoulder height 100 cm (3′ 3″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-red-kangaroo",
+  "slug": "red-kangaroo",
+  "name": "Red Kangaroo",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "kangaroo-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 150,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 140,
+    "max_value": 160
+   },
+   {
+    "dimension": "body_length",
+    "value": 100,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 85,
+    "max_value": 120
+   },
+   {
+    "dimension": "total_length",
+    "value": 230,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 200,
+    "max_value": 260
+   },
+   {
+    "dimension": "weight",
+    "value": 85,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-red-kangaroo",
+    "name": "Wikipedia — Red Kangaroo",
+    "url": "https://en.wikipedia.org/wiki/Red_kangaroo",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The red kangaroo measures about 150 cm in standing height, or 4′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "Kangaroos are usually measured standing upright, which is why their height figure is compared with human height rather than shoulder height."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Red Kangaroo Size: Height, Length and Weight",
+   "description": "How big is the red kangaroo? Typical adult standing height 150 cm (4′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-western-gorilla",
+  "slug": "western-gorilla",
+  "name": "Western Gorilla",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "gorilla-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 170,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 150,
+    "max_value": 180
+   },
+   {
+    "dimension": "weight",
+    "value": 160,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-western-gorilla",
+    "name": "Wikipedia — Western Gorilla",
+    "url": "https://en.wikipedia.org/wiki/Western_gorilla",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The western gorilla measures about 170 cm in standing height, or 5′ 7″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "An adult male gorilla standing upright reaches about 170 cm, but it normally moves on all fours, where its shoulder height is closer to 90 cm."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Western Gorilla Size: Height, Length and Weight",
+   "description": "How big is the western gorilla? Typical adult standing height 170 cm (5′ 7″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-chimpanzee",
+  "slug": "chimpanzee",
+  "name": "Chimpanzee",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "monkey-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 120,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 100,
+    "max_value": 140
+   },
+   {
+    "dimension": "weight",
+    "value": 50,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-chimpanzee",
+    "name": "Wikipedia — Chimpanzee",
+    "url": "https://en.wikipedia.org/wiki/Chimpanzee",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The chimpanzee measures about 120 cm in standing height, or 3′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Chimpanzee Size: Height, Length and Weight",
+   "description": "How big is the chimpanzee? Typical adult standing height 120 cm (3′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-orangutan",
+  "slug": "orangutan",
+  "name": "Orangutan",
+  "category": "animal",
+  "subcategory": "mammals",
+  "silhouette": "monkey-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 137,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 120,
+    "max_value": 150
+   },
+   {
+    "dimension": "weight",
+    "value": 75,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-orangutan",
+    "name": "Wikipedia — Orangutan",
+    "url": "https://en.wikipedia.org/wiki/Orangutan",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The orangutan measures about 137 cm in standing height, or 4′ 6″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Orangutan Size: Height, Length and Weight",
+   "description": "How big is the orangutan? Typical adult standing height 137 cm (4′ 6″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-blue-whale",
+  "slug": "blue-whale",
+  "name": "Blue Whale",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "whale-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 2400,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 2400,
+    "max_value": 3000
+   },
+   {
+    "dimension": "total_length",
+    "value": 2700,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 2400,
+    "max_value": 3000
+   },
+   {
+    "dimension": "weight",
+    "value": 150000,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-blue-whale",
+    "name": "Wikipedia — Blue Whale",
+    "url": "https://en.wikipedia.org/wiki/Blue_whale",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The blue whale measures about 2400 cm in body length, or 78′ 9″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The blue whale is the largest animal known to have lived. Its body length is roughly four times the length of a T. rex and 14 times a giraffe's standing height.",
+    "Lengths are usually estimated from whaling records and aerial photogrammetry, so figures carry a wider margin than land mammal measurements."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Blue Whale Size: Height, Length and Weight",
+   "description": "How big is the blue whale? Typical adult body length 2400 cm (78′ 9″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-fin-whale",
+  "slug": "fin-whale",
+  "name": "Fin Whale",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "whale-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 2200,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 2000,
+    "max_value": 2400
+   },
+   {
+    "dimension": "weight",
+    "value": 70000,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-fin-whale",
+    "name": "Wikipedia — Fin Whale",
+    "url": "https://en.wikipedia.org/wiki/Fin_whale",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The fin whale measures about 2200 cm in body length, or 72′ 2″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Fin Whale Size: Height, Length and Weight",
+   "description": "How big is the fin whale? Typical adult body length 2200 cm (72′ 2″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-humpback-whale",
+  "slug": "humpback-whale",
+  "name": "Humpback Whale",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "whale-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 1500,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 1200,
+    "max_value": 1600
+   },
+   {
+    "dimension": "weight",
+    "value": 30000,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-humpback-whale",
+    "name": "Wikipedia — Humpback Whale",
+    "url": "https://en.wikipedia.org/wiki/Humpback_whale",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The humpback whale measures about 1500 cm in body length, or 49′ 3″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Humpback Whale Size: Height, Length and Weight",
+   "description": "How big is the humpback whale? Typical adult body length 1500 cm (49′ 3″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-sperm-whale",
+  "slug": "sperm-whale",
+  "name": "Sperm Whale",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "whale-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 1600,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 1100,
+    "max_value": 1600
+   },
+   {
+    "dimension": "weight",
+    "value": 41000,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-sperm-whale",
+    "name": "Wikipedia — Sperm Whale",
+    "url": "https://en.wikipedia.org/wiki/Sperm_whale",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The sperm whale measures about 1600 cm in body length, or 52′ 6″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Sperm Whale Size: Height, Length and Weight",
+   "description": "How big is the sperm whale? Typical adult body length 1600 cm (52′ 6″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-orca",
+  "slug": "orca",
+  "name": "Orca",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "dolphin-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 800,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 700,
+    "max_value": 900
+   },
+   {
+    "dimension": "total_length",
+    "value": 900,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 800,
+    "max_value": 1000
+   },
+   {
+    "dimension": "weight",
+    "value": 5400,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-orca",
+    "name": "Wikipedia — Orca",
+    "url": "https://en.wikipedia.org/wiki/Orca",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The orca measures about 800 cm in body length, or 26′ 3″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The orca is the largest member of the dolphin family, and males are noticeably longer than females with a much taller dorsal fin."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Orca Size: Height, Length and Weight",
+   "description": "How big is the orca? Typical adult body length 800 cm (26′ 3″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-bottlenose-dolphin",
+  "slug": "bottlenose-dolphin",
+  "name": "Bottlenose Dolphin",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "dolphin-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 300,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 250,
+    "max_value": 350
+   },
+   {
+    "dimension": "total_length",
+    "value": 380,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 300,
+    "max_value": 400
+   },
+   {
+    "dimension": "weight",
+    "value": 250,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-bottlenose-dolphin",
+    "name": "Wikipedia — Bottlenose Dolphin",
+    "url": "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The bottlenose dolphin measures about 300 cm in body length, or 9′ 10″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Bottlenose Dolphin Size: Height, Length and Weight",
+   "description": "How big is the bottlenose dolphin? Typical adult body length 300 cm (9′ 10″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-great-white-shark",
+  "slug": "great-white-shark",
+  "name": "Great White Shark",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "shark-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 480,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 400,
+    "max_value": 550
+   },
+   {
+    "dimension": "total_length",
+    "value": 600,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 500,
+    "max_value": 650
+   },
+   {
+    "dimension": "weight",
+    "value": 1100,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-great-white-shark",
+    "name": "Wikipedia — Great White Shark",
+    "url": "https://en.wikipedia.org/wiki/Great_white_shark",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The great white shark measures about 480 cm in body length, or 15′ 9″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The great white is measured as total length including the tail, which makes its body length figure noticeably smaller than its headline length."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Great White Shark Size: Height, Length and Weight",
+   "description": "How big is the great white shark? Typical adult body length 480 cm (15′ 9″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-whale-shark",
+  "slug": "whale-shark",
+  "name": "Whale Shark",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "shark-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 1200,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 1000,
+    "max_value": 1800
+   },
+   {
+    "dimension": "weight",
+    "value": 15000,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-whale-shark",
+    "name": "Wikipedia — Whale Shark",
+    "url": "https://en.wikipedia.org/wiki/Whale_shark",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The whale shark measures about 1200 cm in body length, or 39′ 4″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The whale shark is the largest fish alive, and although it reaches 12 m it is roughly half the length of a blue whale."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Whale Shark Size: Height, Length and Weight",
+   "description": "How big is the whale shark? Typical adult body length 1200 cm (39′ 4″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-tiger-shark",
+  "slug": "tiger-shark",
+  "name": "Tiger Shark",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "shark-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 400,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 325,
+    "max_value": 425
+   },
+   {
+    "dimension": "total_length",
+    "value": 500,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 400,
+    "max_value": 550
+   },
+   {
+    "dimension": "weight",
+    "value": 600,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-tiger-shark",
+    "name": "Wikipedia — Tiger Shark",
+    "url": "https://en.wikipedia.org/wiki/Tiger_shark",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The tiger shark measures about 400 cm in body length, or 13′ 1″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Tiger Shark Size: Height, Length and Weight",
+   "description": "How big is the tiger shark? Typical adult body length 400 cm (13′ 1″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-manta-ray",
+  "slug": "manta-ray",
+  "name": "Manta Ray",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "manta-side",
+  "measurements": [
+   {
+    "dimension": "wingspan",
+    "value": 550,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 500,
+    "max_value": 700
+   },
+   {
+    "dimension": "weight",
+    "value": 1300,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-manta-ray",
+    "name": "Wikipedia — Manta Ray",
+    "url": "https://en.wikipedia.org/wiki/Giant_oceanic_manta_ray",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The manta ray measures about 550 cm in wingspan, or 18′ 1″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "Manta rays are measured by wingspan rather than length, which is why they are compared with bird wingspans and whale lengths in different sections."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Manta Ray Size: Height, Length and Weight",
+   "description": "How big is the manta ray? Typical adult wingspan 550 cm (18′ 1″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-leatherback-sea-turtle",
+  "slug": "leatherback-sea-turtle",
+  "name": "Leatherback Sea Turtle",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "turtle-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 180,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 145,
+    "max_value": 220
+   },
+   {
+    "dimension": "total_length",
+    "value": 220,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 180,
+    "max_value": 260
+   },
+   {
+    "dimension": "weight",
+    "value": 500,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-leatherback-sea-turtle",
+    "name": "Wikipedia — Leatherback Sea Turtle",
+    "url": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The leatherback sea turtle measures about 180 cm in body length, or 5′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The leatherback is the largest living turtle, and its body length includes a shell that is flexible rather than bony."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Leatherback Sea Turtle Size: Height, Length and Weight",
+   "description": "How big is the leatherback sea turtle? Typical adult body length 180 cm (5′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-green-sea-turtle",
+  "slug": "green-sea-turtle",
+  "name": "Green Sea Turtle",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "turtle-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 110,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 90,
+    "max_value": 130
+   },
+   {
+    "dimension": "weight",
+    "value": 160,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-green-sea-turtle",
+    "name": "Wikipedia — Green Sea Turtle",
+    "url": "https://en.wikipedia.org/wiki/Green_sea_turtle",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The green sea turtle measures about 110 cm in body length, or 3′ 7″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Green Sea Turtle Size: Height, Length and Weight",
+   "description": "How big is the green sea turtle? Typical adult body length 110 cm (3′ 7″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-elephant-seal",
+  "slug": "elephant-seal",
+  "name": "Elephant Seal",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "seal-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 450,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 400,
+    "max_value": 500
+   },
+   {
+    "dimension": "total_length",
+    "value": 500,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 450,
+    "max_value": 580
+   },
+   {
+    "dimension": "weight",
+    "value": 2000,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-elephant-seal",
+    "name": "Wikipedia — Elephant Seal",
+    "url": "https://en.wikipedia.org/wiki/Southern_elephant_seal",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The elephant seal measures about 450 cm in body length, or 14′ 9″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "Male southern elephant seals are several times heavier than females, and their body length is measured nose to tail base."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Elephant Seal Size: Height, Length and Weight",
+   "description": "How big is the elephant seal? Typical adult body length 450 cm (14′ 9″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-walrus",
+  "slug": "walrus",
+  "name": "Walrus",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "silhouette": "seal-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 320,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 280,
+    "max_value": 360
+   },
+   {
+    "dimension": "weight",
+    "value": 1200,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-walrus",
+    "name": "Wikipedia — Walrus",
+    "url": "https://en.wikipedia.org/wiki/Walrus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The walrus measures about 320 cm in body length, or 10′ 6″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Walrus Size: Height, Length and Weight",
+   "description": "How big is the walrus? Typical adult body length 320 cm (10′ 6″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-ostrich",
+  "slug": "ostrich",
+  "name": "Ostrich",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "ostrich-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 250,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 210,
+    "max_value": 280
+   },
+   {
+    "dimension": "weight",
+    "value": 110,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-ostrich",
+    "name": "Wikipedia — Ostrich",
+    "url": "https://en.wikipedia.org/wiki/Common_ostrich",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The ostrich measures about 250 cm in standing height, or 8′ 2″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The ostrich is the tallest living bird: at 2.5 m it is taller than most professional basketball players and about 1 m taller than an emu."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Ostrich Size: Height, Length and Weight",
+   "description": "How big is the ostrich? Typical adult standing height 250 cm (8′ 2″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-emu",
+  "slug": "emu",
+  "name": "Emu",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "ostrich-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 170,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 150,
+    "max_value": 190
+   },
+   {
+    "dimension": "weight",
+    "value": 40,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-emu",
+    "name": "Wikipedia — Emu",
+    "url": "https://en.wikipedia.org/wiki/Emu",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The emu measures about 170 cm in standing height, or 5′ 7″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Emu Size: Height, Length and Weight",
+   "description": "How big is the emu? Typical adult standing height 170 cm (5′ 7″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-bald-eagle",
+  "slug": "bald-eagle",
+  "name": "Bald Eagle",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "eagle-soaring",
+  "measurements": [
+   {
+    "dimension": "wingspan",
+    "value": 220,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 180,
+    "max_value": 230
+   },
+   {
+    "dimension": "body_length",
+    "value": 90,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 70,
+    "max_value": 100
+   },
+   {
+    "dimension": "weight",
+    "value": 5,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-bald-eagle",
+    "name": "Wikipedia — Bald Eagle",
+    "url": "https://en.wikipedia.org/wiki/Bald_eagle",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The bald eagle measures about 90 cm in wingspan, or 2′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "A bald eagle's wingspan is roughly four times its body length, which is why wingspan is the standard comparison figure for birds of prey."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Bald Eagle Size: Height, Length and Weight",
+   "description": "How big is the bald eagle? Typical adult wingspan 90 cm (2′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-golden-eagle",
+  "slug": "golden-eagle",
+  "name": "Golden Eagle",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "eagle-soaring",
+  "measurements": [
+   {
+    "dimension": "wingspan",
+    "value": 220,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 180,
+    "max_value": 240
+   },
+   {
+    "dimension": "body_length",
+    "value": 85,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 66,
+    "max_value": 100
+   },
+   {
+    "dimension": "weight",
+    "value": 5,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-golden-eagle",
+    "name": "Wikipedia — Golden Eagle",
+    "url": "https://en.wikipedia.org/wiki/Golden_eagle",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The golden eagle measures about 85 cm in wingspan, or 2′ 9″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Golden Eagle Size: Height, Length and Weight",
+   "description": "How big is the golden eagle? Typical adult wingspan 85 cm (2′ 9″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-andean-condor",
+  "slug": "andean-condor",
+  "name": "Andean Condor",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "eagle-soaring",
+  "measurements": [
+   {
+    "dimension": "wingspan",
+    "value": 310,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 270,
+    "max_value": 330
+   },
+   {
+    "dimension": "body_length",
+    "value": 120,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 100,
+    "max_value": 130
+   },
+   {
+    "dimension": "weight",
+    "value": 12,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-andean-condor",
+    "name": "Wikipedia — Andean Condor",
+    "url": "https://en.wikipedia.org/wiki/Andean_condor",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The andean condor measures about 120 cm in wingspan, or 3′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The Andean condor has one of the largest wingspans of any land bird, about 1 m wider than a bald eagle's."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Andean Condor Size: Height, Length and Weight",
+   "description": "How big is the andean condor? Typical adult wingspan 120 cm (3′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-wandering-albatross",
+  "slug": "wandering-albatross",
+  "name": "Wandering Albatross",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "eagle-soaring",
+  "measurements": [
+   {
+    "dimension": "wingspan",
+    "value": 320,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 300,
+    "max_value": 350
+   },
+   {
+    "dimension": "body_length",
+    "value": 120,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 100,
+    "max_value": 135
+   },
+   {
+    "dimension": "weight",
+    "value": 9,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-wandering-albatross",
+    "name": "Wikipedia — Wandering Albatross",
+    "url": "https://en.wikipedia.org/wiki/Wandering_albatross",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The wandering albatross measures about 120 cm in wingspan, or 3′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The wandering albatross has the largest wingspan of any living bird, and it spends most of its life in flight over open ocean."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Wandering Albatross Size: Height, Length and Weight",
+   "description": "How big is the wandering albatross? Typical adult wingspan 120 cm (3′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-peregrine-falcon",
+  "slug": "peregrine-falcon",
+  "name": "Peregrine Falcon",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "eagle-soaring",
+  "measurements": [
+   {
+    "dimension": "wingspan",
+    "value": 110,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 80,
+    "max_value": 120
+   },
+   {
+    "dimension": "body_length",
+    "value": 45,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 36,
+    "max_value": 50
+   },
+   {
+    "dimension": "weight",
+    "value": 0.9,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-peregrine-falcon",
+    "name": "Wikipedia — Peregrine Falcon",
+    "url": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The peregrine falcon measures about 45 cm in wingspan, or 1′ 6″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Peregrine Falcon Size: Height, Length and Weight",
+   "description": "How big is the peregrine falcon? Typical adult wingspan 45 cm (1′ 6″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-emperor-penguin",
+  "slug": "emperor-penguin",
+  "name": "Emperor Penguin",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "penguin-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 115,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 100,
+    "max_value": 130
+   },
+   {
+    "dimension": "weight",
+    "value": 30,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-emperor-penguin",
+    "name": "Wikipedia — Emperor Penguin",
+    "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The emperor penguin measures about 115 cm in standing height, or 3′ 9″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The emperor penguin is the tallest living penguin, at about 115 cm — roughly 60 cm shorter than an ostrich."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Emperor Penguin Size: Height, Length and Weight",
+   "description": "How big is the emperor penguin? Typical adult standing height 115 cm (3′ 9″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-king-penguin",
+  "slug": "king-penguin",
+  "name": "King Penguin",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "penguin-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 90,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 70,
+    "max_value": 100
+   },
+   {
+    "dimension": "weight",
+    "value": 15,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-king-penguin",
+    "name": "Wikipedia — King Penguin",
+    "url": "https://en.wikipedia.org/wiki/King_penguin",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The king penguin measures about 90 cm in standing height, or 2′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "King Penguin Size: Height, Length and Weight",
+   "description": "How big is the king penguin? Typical adult standing height 90 cm (2′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-mute-swan",
+  "slug": "mute-swan",
+  "name": "Mute Swan",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "swan-side",
+  "measurements": [
+   {
+    "dimension": "wingspan",
+    "value": 230,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 200,
+    "max_value": 240
+   },
+   {
+    "dimension": "body_length",
+    "value": 150,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 140,
+    "max_value": 160
+   },
+   {
+    "dimension": "weight",
+    "value": 11,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-mute-swan",
+    "name": "Wikipedia — Mute Swan",
+    "url": "https://en.wikipedia.org/wiki/Mute_swan",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The mute swan measures about 150 cm in wingspan, or 4′ 11″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "A mute swan's wingspan is close to a bald eagle's, but its body length is much longer because of its extended neck."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Mute Swan Size: Height, Length and Weight",
+   "description": "How big is the mute swan? Typical adult wingspan 150 cm (4′ 11″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-greater-flamingo",
+  "slug": "greater-flamingo",
+  "name": "Greater Flamingo",
+  "category": "animal",
+  "subcategory": "birds",
+  "silhouette": "swan-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 130,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 110,
+    "max_value": 150
+   },
+   {
+    "dimension": "weight",
+    "value": 3.5,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-greater-flamingo",
+    "name": "Wikipedia — Greater Flamingo",
+    "url": "https://en.wikipedia.org/wiki/Greater_flamingo",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The greater flamingo measures about 130 cm in standing height, or 4′ 3″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Greater Flamingo Size: Height, Length and Weight",
+   "description": "How big is the greater flamingo? Typical adult standing height 130 cm (4′ 3″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-saltwater-crocodile",
+  "slug": "saltwater-crocodile",
+  "name": "Saltwater Crocodile",
+  "category": "animal",
+  "subcategory": "reptiles",
+  "silhouette": "crocodile-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 480,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 400,
+    "max_value": 600
+   },
+   {
+    "dimension": "total_length",
+    "value": 600,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 500,
+    "max_value": 700
+   },
+   {
+    "dimension": "weight",
+    "value": 700,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-saltwater-crocodile",
+    "name": "Wikipedia — Saltwater Crocodile",
+    "url": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The saltwater crocodile measures about 480 cm in body length, or 15′ 9″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The saltwater crocodile is the largest living reptile. Total length includes the tail, which is roughly half the animal."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Saltwater Crocodile Size: Height, Length and Weight",
+   "description": "How big is the saltwater crocodile? Typical adult body length 480 cm (15′ 9″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-nile-crocodile",
+  "slug": "nile-crocodile",
+  "name": "Nile Crocodile",
+  "category": "animal",
+  "subcategory": "reptiles",
+  "silhouette": "crocodile-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 420,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 350,
+    "max_value": 500
+   },
+   {
+    "dimension": "total_length",
+    "value": 500,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 400,
+    "max_value": 600
+   },
+   {
+    "dimension": "weight",
+    "value": 500,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-nile-crocodile",
+    "name": "Wikipedia — Nile Crocodile",
+    "url": "https://en.wikipedia.org/wiki/Nile_crocodile",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The nile crocodile measures about 420 cm in body length, or 13′ 9″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Nile Crocodile Size: Height, Length and Weight",
+   "description": "How big is the nile crocodile? Typical adult body length 420 cm (13′ 9″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-komodo-dragon",
+  "slug": "komodo-dragon",
+  "name": "Komodo Dragon",
+  "category": "animal",
+  "subcategory": "reptiles",
+  "silhouette": "crocodile-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 200,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 180,
+    "max_value": 240
+   },
+   {
+    "dimension": "total_length",
+    "value": 300,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 260,
+    "max_value": 350
+   },
+   {
+    "dimension": "weight",
+    "value": 80,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-komodo-dragon",
+    "name": "Wikipedia — Komodo Dragon",
+    "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The komodo dragon measures about 200 cm in body length, or 6′ 7″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The Komodo dragon is the largest living lizard, and its total length is roughly one and a half times its body length because of the tail."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Komodo Dragon Size: Height, Length and Weight",
+   "description": "How big is the komodo dragon? Typical adult body length 200 cm (6′ 7″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-green-anaconda",
+  "slug": "green-anaconda",
+  "name": "Green Anaconda",
+  "category": "animal",
+  "subcategory": "reptiles",
+  "silhouette": "snake-side",
+  "measurements": [
+   {
+    "dimension": "total_length",
+    "value": 500,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 400,
+    "max_value": 600
+   },
+   {
+    "dimension": "weight",
+    "value": 70,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-green-anaconda",
+    "name": "Wikipedia — Green Anaconda",
+    "url": "https://en.wikipedia.org/wiki/Green_anaconda",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The green anaconda measures about 500 cm in total length, or 16′ 5″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": [
+    "The green anaconda is the heaviest snake. Quoted lengths are often estimates, because measuring a large constrictor in the field is difficult."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Green Anaconda Size: Height, Length and Weight",
+   "description": "How big is the green anaconda? Typical adult total length 500 cm (16′ 5″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "animal-king-cobra",
+  "slug": "king-cobra",
+  "name": "King Cobra",
+  "category": "animal",
+  "subcategory": "reptiles",
+  "silhouette": "snake-side",
+  "measurements": [
+   {
+    "dimension": "total_length",
+    "value": 400,
+    "unit": "cm",
+    "measurement_type": "adult_typical",
+    "min_value": 300,
+    "max_value": 550
+   },
+   {
+    "dimension": "weight",
+    "value": 6,
+    "unit": "kg",
+    "measurement_type": "adult_typical"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-king-cobra",
+    "name": "Wikipedia — King Cobra",
+    "url": "https://en.wikipedia.org/wiki/King_cobra",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The king cobra measures about 400 cm in total length, or 13′ 1″. Figures cover typical adults of the species; individual animals and the two sexes vary within the range shown below.",
+   "measurement_method": "All values are typical adult measurements, converted to centimetres internally. Shoulder height is measured at the withers, body length runs from the snout to the base of the tail, and total length includes the tail. Range values reflect the spread between small adult females and large adult males; the plotted figure is the typical adult value, not an average of the extremes.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "King Cobra Size: Height, Length and Weight",
+   "description": "How big is the king cobra? Typical adult total length 400 cm (13′ 1″), with the measurement definition, range and sources. Compare it to other animals."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ }
+]

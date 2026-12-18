@@ -1,0 +1,828 @@
+[
+ {
+  "id": "dinosaur-tyrannosaurus-rex",
+  "slug": "tyrannosaurus-rex",
+  "name": "Tyrannosaurus rex",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "trex-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 400,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 340,
+    "max_value": 440
+   },
+   {
+    "dimension": "body_length",
+    "value": 1200,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 1150,
+    "max_value": 1250
+   },
+   {
+    "dimension": "total_length",
+    "value": 1200,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 1150,
+    "max_value": 1250
+   },
+   {
+    "dimension": "weight",
+    "value": 8000,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-tyrannosaurus-rex",
+    "name": "Wikipedia — Tyrannosaurus rex",
+    "url": "https://en.wikipedia.org/wiki/Tyrannosaurus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Tyrannosaurus rex is estimated at roughly 12.0 m in total length, with a published range of 11.5–12.5 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "T. rex was about 12 m long and stood roughly 4 m at the hip, which is taller than a giraffe's shoulder but shorter than its head.",
+    "Mass estimates have ranged from 5 to 9 tonnes; the 8 tonne figure here is a mid-range estimate from recent models."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Tyrannosaurus rex Size: Length, Height and Weight",
+   "description": "Tyrannosaurus rex reached about 12.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-triceratops",
+  "slug": "triceratops",
+  "name": "Triceratops",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "triceratops-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 300,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 255,
+    "max_value": 330
+   },
+   {
+    "dimension": "body_length",
+    "value": 800,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 700,
+    "max_value": 900
+   },
+   {
+    "dimension": "total_length",
+    "value": 900,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 800,
+    "max_value": 1000
+   },
+   {
+    "dimension": "weight",
+    "value": 9000,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-triceratops",
+    "name": "Wikipedia — Triceratops",
+    "url": "https://en.wikipedia.org/wiki/Triceratops",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Triceratops is estimated at roughly 9.0 m in total length, with a published range of 8.0–10.0 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Triceratops was about as long as a T. rex but heavier, and its skull alone could reach 2.5 m including the frill."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Triceratops Size: Length, Height and Weight",
+   "description": "Triceratops reached about 9.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-brachiosaurus",
+  "slug": "brachiosaurus",
+  "name": "Brachiosaurus",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "sauropod-side",
+  "measurements": [
+   {
+    "dimension": "body_length",
+    "value": 1800,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 1600,
+    "max_value": 2000
+   },
+   {
+    "dimension": "total_length",
+    "value": 2100,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 1900,
+    "max_value": 2300
+   },
+   {
+    "dimension": "height",
+    "value": 1300,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 1100,
+    "max_value": 1400
+   },
+   {
+    "dimension": "weight",
+    "value": 35000,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-brachiosaurus",
+    "name": "Wikipedia — Brachiosaurus",
+    "url": "https://en.wikipedia.org/wiki/Brachiosaurus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Brachiosaurus is estimated at roughly 21.0 m in total length, with a published range of 19.0–23.0 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Brachiosaurus held its neck more upright than other sauropods, which is why its standing height is quoted separately from its length.",
+    "Its 13 m height is about 2.6 times a giraffe's total height, which is the closest living comparison."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Brachiosaurus Size: Length, Height and Weight",
+   "description": "Brachiosaurus reached about 21.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-diplodocus",
+  "slug": "diplodocus",
+  "name": "Diplodocus",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "sauropod-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 500,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 425,
+    "max_value": 550
+   },
+   {
+    "dimension": "body_length",
+    "value": 1600,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 1500,
+    "max_value": 1800
+   },
+   {
+    "dimension": "total_length",
+    "value": 2500,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 2300,
+    "max_value": 2700
+   },
+   {
+    "dimension": "weight",
+    "value": 15000,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-diplodocus",
+    "name": "Wikipedia — Diplodocus",
+    "url": "https://en.wikipedia.org/wiki/Diplodocus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Diplodocus is estimated at roughly 25.0 m in total length, with a published range of 23.0–27.0 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Diplodocus was longer than Brachiosaurus but much lighter, with a long whip-like tail making up a large part of its total length."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Diplodocus Size: Length, Height and Weight",
+   "description": "Diplodocus reached about 25.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-stegosaurus",
+  "slug": "stegosaurus",
+  "name": "Stegosaurus",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "stegosaurus-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 400,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 340,
+    "max_value": 440
+   },
+   {
+    "dimension": "body_length",
+    "value": 700,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 650,
+    "max_value": 750
+   },
+   {
+    "dimension": "total_length",
+    "value": 900,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 800,
+    "max_value": 950
+   },
+   {
+    "dimension": "weight",
+    "value": 5000,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-stegosaurus",
+    "name": "Wikipedia — Stegosaurus",
+    "url": "https://en.wikipedia.org/wiki/Stegosaurus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Stegosaurus is estimated at roughly 9.0 m in total length, with a published range of 8.0–9.5 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Stegosaurus was about 9 m long but stood under 2 m at the hip, and its back plates added another metre of height."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Stegosaurus Size: Length, Height and Weight",
+   "description": "Stegosaurus reached about 9.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-ankylosaurus",
+  "slug": "ankylosaurus",
+  "name": "Ankylosaurus",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "ankylosaurus-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 170,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 144,
+    "max_value": 187
+   },
+   {
+    "dimension": "body_length",
+    "value": 600,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 540,
+    "max_value": 700
+   },
+   {
+    "dimension": "total_length",
+    "value": 800,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 700,
+    "max_value": 900
+   },
+   {
+    "dimension": "weight",
+    "value": 6000,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-ankylosaurus",
+    "name": "Wikipedia — Ankylosaurus",
+    "url": "https://en.wikipedia.org/wiki/Ankylosaurus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Ankylosaurus is estimated at roughly 8.0 m in total length, with a published range of 7.0–9.0 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Ankylosaurus was low and wide, roughly the length of a small bus but only about 1.7 m tall, with a tail club at the end."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Ankylosaurus Size: Length, Height and Weight",
+   "description": "Ankylosaurus reached about 8.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-velociraptor",
+  "slug": "velociraptor",
+  "name": "Velociraptor",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "raptor-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 60,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 51,
+    "max_value": 66
+   },
+   {
+    "dimension": "body_length",
+    "value": 150,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 130,
+    "max_value": 170
+   },
+   {
+    "dimension": "total_length",
+    "value": 200,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 180,
+    "max_value": 220
+   },
+   {
+    "dimension": "weight",
+    "value": 15,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-velociraptor",
+    "name": "Wikipedia — Velociraptor",
+    "url": "https://en.wikipedia.org/wiki/Velociraptor",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Velociraptor is estimated at roughly 2.0 m in total length, with a published range of 1.8–2.2 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Velociraptor was about the size of a large turkey, roughly 2 m long including the tail and well under 1 m tall — far smaller than its film portrayal."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Velociraptor Size: Length, Height and Weight",
+   "description": "Velociraptor reached about 2.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-spinosaurus",
+  "slug": "spinosaurus",
+  "name": "Spinosaurus",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "trex-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 450,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 382,
+    "max_value": 495
+   },
+   {
+    "dimension": "body_length",
+    "value": 1200,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 1100,
+    "max_value": 1400
+   },
+   {
+    "dimension": "total_length",
+    "value": 1400,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 1200,
+    "max_value": 1500
+   },
+   {
+    "dimension": "weight",
+    "value": 7000,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-spinosaurus",
+    "name": "Wikipedia — Spinosaurus",
+    "url": "https://en.wikipedia.org/wiki/Spinosaurus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Spinosaurus is estimated at roughly 14.0 m in total length, with a published range of 12.0–15.0 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Spinosaurus was longer than T. rex and carried a sail on its back that added more than a metre to its height."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Spinosaurus Size: Length, Height and Weight",
+   "description": "Spinosaurus reached about 14.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-allosaurus",
+  "slug": "allosaurus",
+  "name": "Allosaurus",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "trex-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 300,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 255,
+    "max_value": 330
+   },
+   {
+    "dimension": "body_length",
+    "value": 800,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 700,
+    "max_value": 900
+   },
+   {
+    "dimension": "total_length",
+    "value": 900,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 800,
+    "max_value": 1000
+   },
+   {
+    "dimension": "weight",
+    "value": 2000,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-allosaurus",
+    "name": "Wikipedia — Allosaurus",
+    "url": "https://en.wikipedia.org/wiki/Allosaurus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Allosaurus is estimated at roughly 9.0 m in total length, with a published range of 8.0–10.0 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Allosaurus was the most common large predator of the Late Jurassic, about two thirds the length of a T. rex."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Allosaurus Size: Length, Height and Weight",
+   "description": "Allosaurus reached about 9.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-parasaurolophus",
+  "slug": "parasaurolophus",
+  "name": "Parasaurolophus",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "raptor-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 400,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 340,
+    "max_value": 440
+   },
+   {
+    "dimension": "body_length",
+    "value": 800,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 700,
+    "max_value": 900
+   },
+   {
+    "dimension": "total_length",
+    "value": 1000,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 900,
+    "max_value": 1100
+   },
+   {
+    "dimension": "weight",
+    "value": 2700,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-parasaurolophus",
+    "name": "Wikipedia — Parasaurolophus",
+    "url": "https://en.wikipedia.org/wiki/Parasaurolophus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Parasaurolophus is estimated at roughly 10.0 m in total length, with a published range of 9.0–11.0 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Parasaurolophus walked on two legs but is usually measured nose to tail, and its hollow head crest could exceed 1 m."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Parasaurolophus Size: Length, Height and Weight",
+   "description": "Parasaurolophus reached about 10.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-apatosaurus",
+  "slug": "apatosaurus",
+  "name": "Apatosaurus",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "sauropod-side",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 500,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 425,
+    "max_value": 550
+   },
+   {
+    "dimension": "body_length",
+    "value": 1700,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 1500,
+    "max_value": 1900
+   },
+   {
+    "dimension": "total_length",
+    "value": 2200,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 2000,
+    "max_value": 2400
+   },
+   {
+    "dimension": "weight",
+    "value": 20000,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-apatosaurus",
+    "name": "Wikipedia — Apatosaurus",
+    "url": "https://en.wikipedia.org/wiki/Apatosaurus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Apatosaurus is estimated at roughly 22.0 m in total length, with a published range of 20.0–24.0 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Apatosaurus is the genus that the popular name Brontosaurus was long applied to; both are bulkier and shorter-necked than Diplodocus."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Apatosaurus Size: Length, Height and Weight",
+   "description": "Apatosaurus reached about 22.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "dinosaur-pteranodon",
+  "slug": "pteranodon",
+  "name": "Pteranodon",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "silhouette": "eagle-soaring",
+  "measurements": [
+   {
+    "dimension": "wingspan",
+    "value": 600,
+    "unit": "cm",
+    "measurement_type": "estimate",
+    "min_value": 500,
+    "max_value": 700
+   },
+   {
+    "dimension": "weight",
+    "value": 25,
+    "unit": "kg",
+    "measurement_type": "estimate"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-pteranodon",
+    "name": "Wikipedia — Pteranodon",
+    "url": "https://en.wikipedia.org/wiki/Pteranodon",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   },
+   {
+    "id": "nhm-dino-directory",
+    "name": "Natural History Museum — Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory.html",
+    "accessed_at": "2026-12-11",
+    "source_type": "institutional_reference"
+   }
+  ],
+  "content": {
+   "summary": "Pteranodon is estimated at roughly 6.0 m in total length, with a published range of 5.0–7.0 m.",
+   "measurement_method": "Dinosaur sizes are estimates reconstructed from fossil skeletons, and published figures differ between studies. Lengths are measured along the vertebral column from snout to tail tip; heights are quoted at the hip unless a standing height is specified. Mass is the least certain figure, often varying by a factor of two between methods.",
+   "facts": [
+    "Pteranodon was a pterosaur, not a dinosaur, but it is usually grouped with them in size comparisons. Its 6 m wingspan is about 27 times a bald eagle's."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Pteranodon Size: Length, Height and Weight",
+   "description": "Pteranodon reached about 6.0 m in total length. See the estimated size range, how it compares with modern animals and humans, and the sources behind the figures."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ }
+]

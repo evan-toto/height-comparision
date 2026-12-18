@@ -1,0 +1,3970 @@
+[
+ {
+  "id": "person-tom-cruise",
+  "slug": "tom-cruise",
+  "name": "Tom Cruise",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 170,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-tom-cruise",
+    "name": "Wikipedia — Tom Cruise",
+    "url": "https://en.wikipedia.org/wiki/Tom_Cruise",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Tom Cruise is listed at 170 cm, which is 5′ 7″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "His height is one of the most frequently searched among actors, largely because he is often framed next to taller co-stars."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Tom Cruise Height in cm and Feet",
+   "description": "Tom Cruise is reported at 170 cm (5′ 7″). See the height in feet and inches, how it compares with other actors, and add Tom Cruise to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-dwayne-johnson",
+  "slug": "dwayne-johnson",
+  "name": "Dwayne Johnson",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 196,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-dwayne-johnson",
+    "name": "Wikipedia — Dwayne Johnson",
+    "url": "https://en.wikipedia.org/wiki/Dwayne_Johnson",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Dwayne Johnson is listed at 196 cm, which is 6′ 5″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "He was a college football defensive lineman before turning to professional wrestling, where his size was a core part of his persona."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Dwayne Johnson Height in cm and Feet",
+   "description": "Dwayne Johnson is reported at 196 cm (6′ 5″). See the height in feet and inches, how it compares with other actors, and add Dwayne Johnson to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-leonardo-dicaprio",
+  "slug": "leonardo-dicaprio",
+  "name": "Leonardo DiCaprio",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 180,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-leonardo-dicaprio",
+    "name": "Wikipedia — Leonardo DiCaprio",
+    "url": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Leonardo DiCaprio is listed at 180 cm, which is 5′ 11″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Leonardo DiCaprio Height in cm and Feet",
+   "description": "Leonardo DiCaprio is reported at 180 cm (5′ 11″). See the height in feet and inches, how it compares with other actors, and add Leonardo DiCaprio to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-brad-pitt",
+  "slug": "brad-pitt",
+  "name": "Brad Pitt",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 180,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-brad-pitt",
+    "name": "Wikipedia — Brad Pitt",
+    "url": "https://en.wikipedia.org/wiki/Brad_Pitt",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Brad Pitt is listed at 180 cm, which is 5′ 11″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Brad Pitt Height in cm and Feet",
+   "description": "Brad Pitt is reported at 180 cm (5′ 11″). See the height in feet and inches, how it compares with other actors, and add Brad Pitt to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-will-smith",
+  "slug": "will-smith",
+  "name": "Will Smith",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 188,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-will-smith",
+    "name": "Wikipedia — Will Smith",
+    "url": "https://en.wikipedia.org/wiki/Will_Smith",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Will Smith is listed at 188 cm, which is 6′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "His height put him among the taller leading men of his generation of Hollywood action stars."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Will Smith Height in cm and Feet",
+   "description": "Will Smith is reported at 188 cm (6′ 2″). See the height in feet and inches, how it compares with other actors, and add Will Smith to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-robert-downey-jr",
+  "slug": "robert-downey-jr",
+  "name": "Robert Downey Jr.",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 174,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-robert-downey-jr",
+    "name": "Wikipedia — Robert Downey Jr.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Robert Downey Jr. is listed at 174 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "He is several centimetres shorter than the 183 cm height often quoted for his Iron Man co-star Chris Evans."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Robert Downey Jr. Height in cm and Feet",
+   "description": "Robert Downey Jr. is reported at 174 cm (5′ 9″). See the height in feet and inches, how it compares with other actors, and add Robert Downey Jr. to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-chris-hemsworth",
+  "slug": "chris-hemsworth",
+  "name": "Chris Hemsworth",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 190,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-chris-hemsworth",
+    "name": "Wikipedia — Chris Hemsworth",
+    "url": "https://en.wikipedia.org/wiki/Chris_Hemsworth",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Chris Hemsworth is listed at 190 cm, which is 6′ 3″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 190 cm he is one of the taller actors cast as a Marvel lead, and he stands 20 cm above Tom Cruise."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Chris Hemsworth Height in cm and Feet",
+   "description": "Chris Hemsworth is reported at 190 cm (6′ 3″). See the height in feet and inches, how it compares with other actors, and add Chris Hemsworth to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-chris-evans",
+  "slug": "chris-evans",
+  "name": "Chris Evans",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 183,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-chris-evans",
+    "name": "Wikipedia — Chris Evans",
+    "url": "https://en.wikipedia.org/wiki/Chris_Evans",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Chris Evans is listed at 183 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Chris Evans Height in cm and Feet",
+   "description": "Chris Evans is reported at 183 cm (6′ 0″). See the height in feet and inches, how it compares with other actors, and add Chris Evans to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-scarlett-johansson",
+  "slug": "scarlett-johansson",
+  "name": "Scarlett Johansson",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 160,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-scarlett-johansson",
+    "name": "Wikipedia — Scarlett Johansson",
+    "url": "https://en.wikipedia.org/wiki/Scarlett_Johansson",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Scarlett Johansson is listed at 160 cm, which is 5′ 3″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "She is 26 cm shorter than Chris Hemsworth, a gap frequently exaggerated by camera framing on screen."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Scarlett Johansson Height in cm and Feet",
+   "description": "Scarlett Johansson is reported at 160 cm (5′ 3″). See the height in feet and inches, how it compares with other actors, and add Scarlett Johansson to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-jennifer-lawrence",
+  "slug": "jennifer-lawrence",
+  "name": "Jennifer Lawrence",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 175,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-jennifer-lawrence",
+    "name": "Wikipedia — Jennifer Lawrence",
+    "url": "https://en.wikipedia.org/wiki/Jennifer_Lawrence",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Jennifer Lawrence is listed at 175 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Jennifer Lawrence Height in cm and Feet",
+   "description": "Jennifer Lawrence is reported at 175 cm (5′ 9″). See the height in feet and inches, how it compares with other actors, and add Jennifer Lawrence to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-emma-stone",
+  "slug": "emma-stone",
+  "name": "Emma Stone",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 168,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-emma-stone",
+    "name": "Wikipedia — Emma Stone",
+    "url": "https://en.wikipedia.org/wiki/Emma_Stone",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Emma Stone is listed at 168 cm, which is 5′ 6″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Emma Stone Height in cm and Feet",
+   "description": "Emma Stone is reported at 168 cm (5′ 6″). See the height in feet and inches, how it compares with other actors, and add Emma Stone to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-natalie-portman",
+  "slug": "natalie-portman",
+  "name": "Natalie Portman",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 160,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-natalie-portman",
+    "name": "Wikipedia — Natalie Portman",
+    "url": "https://en.wikipedia.org/wiki/Natalie_Portman",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Natalie Portman is listed at 160 cm, which is 5′ 3″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Natalie Portman Height in cm and Feet",
+   "description": "Natalie Portman is reported at 160 cm (5′ 3″). See the height in feet and inches, how it compares with other actors, and add Natalie Portman to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-zendaya",
+  "slug": "zendaya",
+  "name": "Zendaya",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 178,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-zendaya",
+    "name": "Wikipedia — Zendaya",
+    "url": "https://en.wikipedia.org/wiki/Zendaya",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Zendaya is listed at 178 cm, which is 5′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 178 cm she is taller than several of her male co-stars, and she has talked about deliberately wearing flatter shoes on some red carpets."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Zendaya Height in cm and Feet",
+   "description": "Zendaya is reported at 178 cm (5′ 10″). See the height in feet and inches, how it compares with other actors, and add Zendaya to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-tom-hanks",
+  "slug": "tom-hanks",
+  "name": "Tom Hanks",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 183,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-tom-hanks",
+    "name": "Wikipedia — Tom Hanks",
+    "url": "https://en.wikipedia.org/wiki/Tom_Hanks",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Tom Hanks is listed at 183 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Tom Hanks Height in cm and Feet",
+   "description": "Tom Hanks is reported at 183 cm (6′ 0″). See the height in feet and inches, how it compares with other actors, and add Tom Hanks to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-keanu-reeves",
+  "slug": "keanu-reeves",
+  "name": "Keanu Reeves",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 186,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-keanu-reeves",
+    "name": "Wikipedia — Keanu Reeves",
+    "url": "https://en.wikipedia.org/wiki/Keanu_Reeves",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Keanu Reeves is listed at 186 cm, which is 6′ 1″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Keanu Reeves Height in cm and Feet",
+   "description": "Keanu Reeves is reported at 186 cm (6′ 1″). See the height in feet and inches, how it compares with other actors, and add Keanu Reeves to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-johnny-depp",
+  "slug": "johnny-depp",
+  "name": "Johnny Depp",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 178,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-johnny-depp",
+    "name": "Wikipedia — Johnny Depp",
+    "url": "https://en.wikipedia.org/wiki/Johnny_Depp",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Johnny Depp is listed at 178 cm, which is 5′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Johnny Depp Height in cm and Feet",
+   "description": "Johnny Depp is reported at 178 cm (5′ 10″). See the height in feet and inches, how it compares with other actors, and add Johnny Depp to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-denzel-washington",
+  "slug": "denzel-washington",
+  "name": "Denzel Washington",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 185,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-denzel-washington",
+    "name": "Wikipedia — Denzel Washington",
+    "url": "https://en.wikipedia.org/wiki/Denzel_Washington",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Denzel Washington is listed at 185 cm, which is 6′ 1″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Denzel Washington Height in cm and Feet",
+   "description": "Denzel Washington is reported at 185 cm (6′ 1″). See the height in feet and inches, how it compares with other actors, and add Denzel Washington to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-morgan-freeman",
+  "slug": "morgan-freeman",
+  "name": "Morgan Freeman",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 188,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-morgan-freeman",
+    "name": "Wikipedia — Morgan Freeman",
+    "url": "https://en.wikipedia.org/wiki/Morgan_Freeman",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Morgan Freeman is listed at 188 cm, which is 6′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Morgan Freeman Height in cm and Feet",
+   "description": "Morgan Freeman is reported at 188 cm (6′ 2″). See the height in feet and inches, how it compares with other actors, and add Morgan Freeman to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-samuel-l-jackson",
+  "slug": "samuel-l-jackson",
+  "name": "Samuel L. Jackson",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 189,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-samuel-l-jackson",
+    "name": "Wikipedia — Samuel L. Jackson",
+    "url": "https://en.wikipedia.org/wiki/Samuel_L._Jackson",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Samuel L. Jackson is listed at 189 cm, which is 6′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Samuel L. Jackson Height in cm and Feet",
+   "description": "Samuel L. Jackson is reported at 189 cm (6′ 2″). See the height in feet and inches, how it compares with other actors, and add Samuel L. Jackson to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-margot-robbie",
+  "slug": "margot-robbie",
+  "name": "Margot Robbie",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 168,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-margot-robbie",
+    "name": "Wikipedia — Margot Robbie",
+    "url": "https://en.wikipedia.org/wiki/Margot_Robbie",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Margot Robbie is listed at 168 cm, which is 5′ 6″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Margot Robbie Height in cm and Feet",
+   "description": "Margot Robbie is reported at 168 cm (5′ 6″). See the height in feet and inches, how it compares with other actors, and add Margot Robbie to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-anne-hathaway",
+  "slug": "anne-hathaway",
+  "name": "Anne Hathaway",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 173,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-anne-hathaway",
+    "name": "Wikipedia — Anne Hathaway",
+    "url": "https://en.wikipedia.org/wiki/Anne_Hathaway",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Anne Hathaway is listed at 173 cm, which is 5′ 8″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Anne Hathaway Height in cm and Feet",
+   "description": "Anne Hathaway is reported at 173 cm (5′ 8″). See the height in feet and inches, how it compares with other actors, and add Anne Hathaway to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-nicole-kidman",
+  "slug": "nicole-kidman",
+  "name": "Nicole Kidman",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 180,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-nicole-kidman",
+    "name": "Wikipedia — Nicole Kidman",
+    "url": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Nicole Kidman is listed at 180 cm, which is 5′ 11″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 180 cm she is taller than the average adult man in most countries, which has shaped the roles and footwear choices she is offered."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Nicole Kidman Height in cm and Feet",
+   "description": "Nicole Kidman is reported at 180 cm (5′ 11″). See the height in feet and inches, how it compares with other actors, and add Nicole Kidman to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-charlize-theron",
+  "slug": "charlize-theron",
+  "name": "Charlize Theron",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 177,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-charlize-theron",
+    "name": "Wikipedia — Charlize Theron",
+    "url": "https://en.wikipedia.org/wiki/Charlize_Theron",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Charlize Theron is listed at 177 cm, which is 5′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Charlize Theron Height in cm and Feet",
+   "description": "Charlize Theron is reported at 177 cm (5′ 10″). See the height in feet and inches, how it compares with other actors, and add Charlize Theron to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-gal-gadot",
+  "slug": "gal-gadot",
+  "name": "Gal Gadot",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 178,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-gal-gadot",
+    "name": "Wikipedia — Gal Gadot",
+    "url": "https://en.wikipedia.org/wiki/Gal_Gadot",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Gal Gadot is listed at 178 cm, which is 5′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Gal Gadot Height in cm and Feet",
+   "description": "Gal Gadot is reported at 178 cm (5′ 10″). See the height in feet and inches, how it compares with other actors, and add Gal Gadot to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-jason-momoa",
+  "slug": "jason-momoa",
+  "name": "Jason Momoa",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 193,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-jason-momoa",
+    "name": "Wikipedia — Jason Momoa",
+    "url": "https://en.wikipedia.org/wiki/Jason_Momoa",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Jason Momoa is listed at 193 cm, which is 6′ 4″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Jason Momoa Height in cm and Feet",
+   "description": "Jason Momoa is reported at 193 cm (6′ 4″). See the height in feet and inches, how it compares with other actors, and add Jason Momoa to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-vin-diesel",
+  "slug": "vin-diesel",
+  "name": "Vin Diesel",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 182,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-vin-diesel",
+    "name": "Wikipedia — Vin Diesel",
+    "url": "https://en.wikipedia.org/wiki/Vin_Diesel",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Vin Diesel is listed at 182 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Vin Diesel Height in cm and Feet",
+   "description": "Vin Diesel is reported at 182 cm (6′ 0″). See the height in feet and inches, how it compares with other actors, and add Vin Diesel to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-arnold-schwarzenegger",
+  "slug": "arnold-schwarzenegger",
+  "name": "Arnold Schwarzenegger",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 188,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-arnold-schwarzenegger",
+    "name": "Wikipedia — Arnold Schwarzenegger",
+    "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Arnold Schwarzenegger is listed at 188 cm, which is 6′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "He won the Mr. Olympia title seven times, and his listed height was part of his bodybuilding-era statistics."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Arnold Schwarzenegger Height in cm and Feet",
+   "description": "Arnold Schwarzenegger is reported at 188 cm (6′ 2″). See the height in feet and inches, how it compares with other actors, and add Arnold Schwarzenegger to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-sylvester-stallone",
+  "slug": "sylvester-stallone",
+  "name": "Sylvester Stallone",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 177,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-sylvester-stallone",
+    "name": "Wikipedia — Sylvester Stallone",
+    "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Sylvester Stallone is listed at 177 cm, which is 5′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Sylvester Stallone Height in cm and Feet",
+   "description": "Sylvester Stallone is reported at 177 cm (5′ 10″). See the height in feet and inches, how it compares with other actors, and add Sylvester Stallone to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-jackie-chan",
+  "slug": "jackie-chan",
+  "name": "Jackie Chan",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 174,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-jackie-chan",
+    "name": "Wikipedia — Jackie Chan",
+    "url": "https://en.wikipedia.org/wiki/Jackie_Chan",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Jackie Chan is listed at 174 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Jackie Chan Height in cm and Feet",
+   "description": "Jackie Chan is reported at 174 cm (5′ 9″). See the height in feet and inches, how it compares with other actors, and add Jackie Chan to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-daniel-craig",
+  "slug": "daniel-craig",
+  "name": "Daniel Craig",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 178,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-daniel-craig",
+    "name": "Wikipedia — Daniel Craig",
+    "url": "https://en.wikipedia.org/wiki/Daniel_Craig",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Daniel Craig is listed at 178 cm, which is 5′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Daniel Craig Height in cm and Feet",
+   "description": "Daniel Craig is reported at 178 cm (5′ 10″). See the height in feet and inches, how it compares with other actors, and add Daniel Craig to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-hugh-jackman",
+  "slug": "hugh-jackman",
+  "name": "Hugh Jackman",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 190,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-hugh-jackman",
+    "name": "Wikipedia — Hugh Jackman",
+    "url": "https://en.wikipedia.org/wiki/Hugh_Jackman",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Hugh Jackman is listed at 190 cm, which is 6′ 3″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Hugh Jackman Height in cm and Feet",
+   "description": "Hugh Jackman is reported at 190 cm (6′ 3″). See the height in feet and inches, how it compares with other actors, and add Hugh Jackman to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-ben-affleck",
+  "slug": "ben-affleck",
+  "name": "Ben Affleck",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 192,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-ben-affleck",
+    "name": "Wikipedia — Ben Affleck",
+    "url": "https://en.wikipedia.org/wiki/Ben_Affleck",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Ben Affleck is listed at 192 cm, which is 6′ 4″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Ben Affleck Height in cm and Feet",
+   "description": "Ben Affleck is reported at 192 cm (6′ 4″). See the height in feet and inches, how it compares with other actors, and add Ben Affleck to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-matt-damon",
+  "slug": "matt-damon",
+  "name": "Matt Damon",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 178,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-matt-damon",
+    "name": "Wikipedia — Matt Damon",
+    "url": "https://en.wikipedia.org/wiki/Matt_Damon",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Matt Damon is listed at 178 cm, which is 5′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Matt Damon Height in cm and Feet",
+   "description": "Matt Damon is reported at 178 cm (5′ 10″). See the height in feet and inches, how it compares with other actors, and add Matt Damon to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-george-clooney",
+  "slug": "george-clooney",
+  "name": "George Clooney",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 180,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-george-clooney",
+    "name": "Wikipedia — George Clooney",
+    "url": "https://en.wikipedia.org/wiki/George_Clooney",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "George Clooney is listed at 180 cm, which is 5′ 11″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "George Clooney Height in cm and Feet",
+   "description": "George Clooney is reported at 180 cm (5′ 11″). See the height in feet and inches, how it compares with other actors, and add George Clooney to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-ryan-gosling",
+  "slug": "ryan-gosling",
+  "name": "Ryan Gosling",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 184,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-ryan-gosling",
+    "name": "Wikipedia — Ryan Gosling",
+    "url": "https://en.wikipedia.org/wiki/Ryan_Gosling",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Ryan Gosling is listed at 184 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Ryan Gosling Height in cm and Feet",
+   "description": "Ryan Gosling is reported at 184 cm (6′ 0″). See the height in feet and inches, how it compares with other actors, and add Ryan Gosling to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-ryan-reynolds",
+  "slug": "ryan-reynolds",
+  "name": "Ryan Reynolds",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 188,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-ryan-reynolds",
+    "name": "Wikipedia — Ryan Reynolds",
+    "url": "https://en.wikipedia.org/wiki/Ryan_Reynolds",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Ryan Reynolds is listed at 188 cm, which is 6′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Ryan Reynolds Height in cm and Feet",
+   "description": "Ryan Reynolds is reported at 188 cm (6′ 2″). See the height in feet and inches, how it compares with other actors, and add Ryan Reynolds to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-timothee-chalamet",
+  "slug": "timothee-chalamet",
+  "name": "Timothee Chalamet",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 178,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-timothee-chalamet",
+    "name": "Wikipedia — Timothee Chalamet",
+    "url": "https://en.wikipedia.org/wiki/Timothee_Chalamet",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Timothee Chalamet is listed at 178 cm, which is 5′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Timothee Chalamet Height in cm and Feet",
+   "description": "Timothee Chalamet is reported at 178 cm (5′ 10″). See the height in feet and inches, how it compares with other actors, and add Timothee Chalamet to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-cillian-murphy",
+  "slug": "cillian-murphy",
+  "name": "Cillian Murphy",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 175,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-cillian-murphy",
+    "name": "Wikipedia — Cillian Murphy",
+    "url": "https://en.wikipedia.org/wiki/Cillian_Murphy",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Cillian Murphy is listed at 175 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Cillian Murphy Height in cm and Feet",
+   "description": "Cillian Murphy is reported at 175 cm (5′ 9″). See the height in feet and inches, how it compares with other actors, and add Cillian Murphy to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-pedro-pascal",
+  "slug": "pedro-pascal",
+  "name": "Pedro Pascal",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 180,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-pedro-pascal",
+    "name": "Wikipedia — Pedro Pascal",
+    "url": "https://en.wikipedia.org/wiki/Pedro_Pascal",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Pedro Pascal is listed at 180 cm, which is 5′ 11″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Pedro Pascal Height in cm and Feet",
+   "description": "Pedro Pascal is reported at 180 cm (5′ 11″). See the height in feet and inches, how it compares with other actors, and add Pedro Pascal to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-michael-b-jordan",
+  "slug": "michael-b-jordan",
+  "name": "Michael B. Jordan",
+  "category": "person",
+  "subcategory": "actors",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 183,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-michael-b-jordan",
+    "name": "Wikipedia — Michael B. Jordan",
+    "url": "https://en.wikipedia.org/wiki/Michael_B._Jordan",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Michael B. Jordan is listed at 183 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Michael B. Jordan Height in cm and Feet",
+   "description": "Michael B. Jordan is reported at 183 cm (6′ 0″). See the height in feet and inches, how it compares with other actors, and add Michael B. Jordan to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-taylor-swift",
+  "slug": "taylor-swift",
+  "name": "Taylor Swift",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 180,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-taylor-swift",
+    "name": "Wikipedia — Taylor Swift",
+    "url": "https://en.wikipedia.org/wiki/Taylor_Swift",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Taylor Swift is listed at 180 cm, which is 5′ 11″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 180 cm she is unusually tall for a pop singer, and her height is often visible when she shares a stage with other artists."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Taylor Swift Height in cm and Feet",
+   "description": "Taylor Swift is reported at 180 cm (5′ 11″). See the height in feet and inches, how it compares with other singers, and add Taylor Swift to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-beyonce",
+  "slug": "beyonce",
+  "name": "Beyonce",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 169,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-beyonce",
+    "name": "Wikipedia — Beyonce",
+    "url": "https://en.wikipedia.org/wiki/Beyonce",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Beyonce is listed at 169 cm, which is 5′ 7″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "Her stage boots and heels frequently add 10 cm or more, which changes how she reads next to her dancers."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Beyonce Height in cm and Feet",
+   "description": "Beyonce is reported at 169 cm (5′ 7″). See the height in feet and inches, how it compares with other singers, and add Beyonce to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-adele",
+  "slug": "adele",
+  "name": "Adele",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 175,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-adele",
+    "name": "Wikipedia — Adele",
+    "url": "https://en.wikipedia.org/wiki/Adele",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Adele is listed at 175 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Adele Height in cm and Feet",
+   "description": "Adele is reported at 175 cm (5′ 9″). See the height in feet and inches, how it compares with other singers, and add Adele to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-ariana-grande",
+  "slug": "ariana-grande",
+  "name": "Ariana Grande",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 153,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-ariana-grande",
+    "name": "Wikipedia — Ariana Grande",
+    "url": "https://en.wikipedia.org/wiki/Ariana_Grande",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Ariana Grande is listed at 153 cm, which is 5′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 153 cm she is one of the shortest major pop stars, roughly 47 cm shorter than Taylor Swift."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Ariana Grande Height in cm and Feet",
+   "description": "Ariana Grande is reported at 153 cm (5′ 0″). See the height in feet and inches, how it compares with other singers, and add Ariana Grande to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-billie-eilish",
+  "slug": "billie-eilish",
+  "name": "Billie Eilish",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 161,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-billie-eilish",
+    "name": "Wikipedia — Billie Eilish",
+    "url": "https://en.wikipedia.org/wiki/Billie_Eilish",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Billie Eilish is listed at 161 cm, which is 5′ 3″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Billie Eilish Height in cm and Feet",
+   "description": "Billie Eilish is reported at 161 cm (5′ 3″). See the height in feet and inches, how it compares with other singers, and add Billie Eilish to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-rihanna",
+  "slug": "rihanna",
+  "name": "Rihanna",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 173,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-rihanna",
+    "name": "Wikipedia — Rihanna",
+    "url": "https://en.wikipedia.org/wiki/Rihanna",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Rihanna is listed at 173 cm, which is 5′ 8″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Rihanna Height in cm and Feet",
+   "description": "Rihanna is reported at 173 cm (5′ 8″). See the height in feet and inches, how it compares with other singers, and add Rihanna to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-lady-gaga",
+  "slug": "lady-gaga",
+  "name": "Lady Gaga",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 155,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-lady-gaga",
+    "name": "Wikipedia — Lady Gaga",
+    "url": "https://en.wikipedia.org/wiki/Lady_Gaga",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Lady Gaga is listed at 155 cm, which is 5′ 1″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Lady Gaga Height in cm and Feet",
+   "description": "Lady Gaga is reported at 155 cm (5′ 1″). See the height in feet and inches, how it compares with other singers, and add Lady Gaga to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-justin-bieber",
+  "slug": "justin-bieber",
+  "name": "Justin Bieber",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 175,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-justin-bieber",
+    "name": "Wikipedia — Justin Bieber",
+    "url": "https://en.wikipedia.org/wiki/Justin_Bieber",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Justin Bieber is listed at 175 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Justin Bieber Height in cm and Feet",
+   "description": "Justin Bieber is reported at 175 cm (5′ 9″). See the height in feet and inches, how it compares with other singers, and add Justin Bieber to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-ed-sheeran",
+  "slug": "ed-sheeran",
+  "name": "Ed Sheeran",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 173,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-ed-sheeran",
+    "name": "Wikipedia — Ed Sheeran",
+    "url": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Ed Sheeran is listed at 173 cm, which is 5′ 8″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Ed Sheeran Height in cm and Feet",
+   "description": "Ed Sheeran is reported at 173 cm (5′ 8″). See the height in feet and inches, how it compares with other singers, and add Ed Sheeran to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-bruno-mars",
+  "slug": "bruno-mars",
+  "name": "Bruno Mars",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 165,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-bruno-mars",
+    "name": "Wikipedia — Bruno Mars",
+    "url": "https://en.wikipedia.org/wiki/Bruno_Mars",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Bruno Mars is listed at 165 cm, which is 5′ 5″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Bruno Mars Height in cm and Feet",
+   "description": "Bruno Mars is reported at 165 cm (5′ 5″). See the height in feet and inches, how it compares with other singers, and add Bruno Mars to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-drake",
+  "slug": "drake",
+  "name": "Drake",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 183,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-drake",
+    "name": "Wikipedia — Drake",
+    "url": "https://en.wikipedia.org/wiki/Drake",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Drake is listed at 183 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Drake Height in cm and Feet",
+   "description": "Drake is reported at 183 cm (6′ 0″). See the height in feet and inches, how it compares with other singers, and add Drake to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-the-weeknd",
+  "slug": "the-weeknd",
+  "name": "The Weeknd",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 173,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-the-weeknd",
+    "name": "Wikipedia — The Weeknd",
+    "url": "https://en.wikipedia.org/wiki/The_Weeknd",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "The Weeknd is listed at 173 cm, which is 5′ 8″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "The Weeknd Height in cm and Feet",
+   "description": "The Weeknd is reported at 173 cm (5′ 8″). See the height in feet and inches, how it compares with other singers, and add The Weeknd to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-harry-styles",
+  "slug": "harry-styles",
+  "name": "Harry Styles",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 183,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-harry-styles",
+    "name": "Wikipedia — Harry Styles",
+    "url": "https://en.wikipedia.org/wiki/Harry_Styles",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Harry Styles is listed at 183 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Harry Styles Height in cm and Feet",
+   "description": "Harry Styles is reported at 183 cm (6′ 0″). See the height in feet and inches, how it compares with other singers, and add Harry Styles to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-dua-lipa",
+  "slug": "dua-lipa",
+  "name": "Dua Lipa",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 173,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-dua-lipa",
+    "name": "Wikipedia — Dua Lipa",
+    "url": "https://en.wikipedia.org/wiki/Dua_Lipa",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Dua Lipa is listed at 173 cm, which is 5′ 8″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Dua Lipa Height in cm and Feet",
+   "description": "Dua Lipa is reported at 173 cm (5′ 8″). See the height in feet and inches, how it compares with other singers, and add Dua Lipa to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-miley-cyrus",
+  "slug": "miley-cyrus",
+  "name": "Miley Cyrus",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 165,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-miley-cyrus",
+    "name": "Wikipedia — Miley Cyrus",
+    "url": "https://en.wikipedia.org/wiki/Miley_Cyrus",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Miley Cyrus is listed at 165 cm, which is 5′ 5″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Miley Cyrus Height in cm and Feet",
+   "description": "Miley Cyrus is reported at 165 cm (5′ 5″). See the height in feet and inches, how it compares with other singers, and add Miley Cyrus to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-selena-gomez",
+  "slug": "selena-gomez",
+  "name": "Selena Gomez",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 165,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-selena-gomez",
+    "name": "Wikipedia — Selena Gomez",
+    "url": "https://en.wikipedia.org/wiki/Selena_Gomez",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Selena Gomez is listed at 165 cm, which is 5′ 5″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Selena Gomez Height in cm and Feet",
+   "description": "Selena Gomez is reported at 165 cm (5′ 5″). See the height in feet and inches, how it compares with other singers, and add Selena Gomez to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-katy-perry",
+  "slug": "katy-perry",
+  "name": "Katy Perry",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 171,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-katy-perry",
+    "name": "Wikipedia — Katy Perry",
+    "url": "https://en.wikipedia.org/wiki/Katy_Perry",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Katy Perry is listed at 171 cm, which is 5′ 7″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Katy Perry Height in cm and Feet",
+   "description": "Katy Perry is reported at 171 cm (5′ 7″). See the height in feet and inches, how it compares with other singers, and add Katy Perry to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-shakira",
+  "slug": "shakira",
+  "name": "Shakira",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 157,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-shakira",
+    "name": "Wikipedia — Shakira",
+    "url": "https://en.wikipedia.org/wiki/Shakira",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Shakira is listed at 157 cm, which is 5′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Shakira Height in cm and Feet",
+   "description": "Shakira is reported at 157 cm (5′ 2″). See the height in feet and inches, how it compares with other singers, and add Shakira to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-madonna",
+  "slug": "madonna",
+  "name": "Madonna",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 164,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-madonna",
+    "name": "Wikipedia — Madonna",
+    "url": "https://en.wikipedia.org/wiki/Madonna",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Madonna is listed at 164 cm, which is 5′ 5″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Madonna Height in cm and Feet",
+   "description": "Madonna is reported at 164 cm (5′ 5″). See the height in feet and inches, how it compares with other singers, and add Madonna to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-elton-john",
+  "slug": "elton-john",
+  "name": "Elton John",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 172,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-elton-john",
+    "name": "Wikipedia — Elton John",
+    "url": "https://en.wikipedia.org/wiki/Elton_John",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Elton John is listed at 172 cm, which is 5′ 8″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Elton John Height in cm and Feet",
+   "description": "Elton John is reported at 172 cm (5′ 8″). See the height in feet and inches, how it compares with other singers, and add Elton John to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-mick-jagger",
+  "slug": "mick-jagger",
+  "name": "Mick Jagger",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 178,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-mick-jagger",
+    "name": "Wikipedia — Mick Jagger",
+    "url": "https://en.wikipedia.org/wiki/Mick_Jagger",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Mick Jagger is listed at 178 cm, which is 5′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Mick Jagger Height in cm and Feet",
+   "description": "Mick Jagger is reported at 178 cm (5′ 10″). See the height in feet and inches, how it compares with other singers, and add Mick Jagger to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-freddie-mercury",
+  "slug": "freddie-mercury",
+  "name": "Freddie Mercury",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 175,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-freddie-mercury",
+    "name": "Wikipedia — Freddie Mercury",
+    "url": "https://en.wikipedia.org/wiki/Freddie_Mercury",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Freddie Mercury is listed at 175 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Freddie Mercury Height in cm and Feet",
+   "description": "Freddie Mercury is reported at 175 cm (5′ 9″). See the height in feet and inches, how it compares with other singers, and add Freddie Mercury to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-elvis-presley",
+  "slug": "elvis-presley",
+  "name": "Elvis Presley",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 183,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-elvis-presley",
+    "name": "Wikipedia — Elvis Presley",
+    "url": "https://en.wikipedia.org/wiki/Elvis_Presley",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Elvis Presley is listed at 183 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Elvis Presley Height in cm and Feet",
+   "description": "Elvis Presley is reported at 183 cm (6′ 0″). See the height in feet and inches, how it compares with other singers, and add Elvis Presley to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-michael-jackson",
+  "slug": "michael-jackson",
+  "name": "Michael Jackson",
+  "category": "person",
+  "subcategory": "singers",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 175,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-michael-jackson",
+    "name": "Wikipedia — Michael Jackson",
+    "url": "https://en.wikipedia.org/wiki/Michael_Jackson",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Michael Jackson is listed at 175 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Michael Jackson Height in cm and Feet",
+   "description": "Michael Jackson is reported at 175 cm (5′ 9″). See the height in feet and inches, how it compares with other singers, and add Michael Jackson to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-shaquille-o-neal",
+  "slug": "shaquille-o-neal",
+  "name": "Shaquille O'Neal",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 216,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-shaquille-o-neal",
+    "name": "Wikipedia — Shaquille O'Neal",
+    "url": "https://en.wikipedia.org/wiki/Shaquille_O'Neal",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Shaquille O'Neal is listed at 216 cm, which is 7′ 1″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 216 cm he is one of the tallest players ever to win an NBA MVP award, and he is 46 cm taller than Tom Cruise."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Shaquille O'Neal Height in cm and Feet",
+   "description": "Shaquille O'Neal is reported at 216 cm (7′ 1″). See the height in feet and inches, how it compares with other athletes, and add Shaquille O'Neal to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-lebron-james",
+  "slug": "lebron-james",
+  "name": "LeBron James",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 206,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-lebron-james",
+    "name": "Wikipedia — LeBron James",
+    "url": "https://en.wikipedia.org/wiki/LeBron_James",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "LeBron James is listed at 206 cm, which is 6′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "He is listed at 206 cm, 10 cm shorter than Shaquille O'Neal but still far above the NBA average of about 200 cm."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "LeBron James Height in cm and Feet",
+   "description": "LeBron James is reported at 206 cm (6′ 9″). See the height in feet and inches, how it compares with other athletes, and add LeBron James to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-kobe-bryant",
+  "slug": "kobe-bryant",
+  "name": "Kobe Bryant",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 198,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-kobe-bryant",
+    "name": "Wikipedia — Kobe Bryant",
+    "url": "https://en.wikipedia.org/wiki/Kobe_Bryant",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Kobe Bryant is listed at 198 cm, which is 6′ 6″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "He was listed at 198 cm, the classic height for an NBA shooting guard."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Kobe Bryant Height in cm and Feet",
+   "description": "Kobe Bryant is reported at 198 cm (6′ 6″). See the height in feet and inches, how it compares with other athletes, and add Kobe Bryant to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-michael-jordan",
+  "slug": "michael-jordan",
+  "name": "Michael Jordan",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 198,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-michael-jordan",
+    "name": "Wikipedia — Michael Jordan",
+    "url": "https://en.wikipedia.org/wiki/Michael_Jordan",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Michael Jordan is listed at 198 cm, which is 6′ 6″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Michael Jordan Height in cm and Feet",
+   "description": "Michael Jordan is reported at 198 cm (6′ 6″). See the height in feet and inches, how it compares with other athletes, and add Michael Jordan to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-kevin-durant",
+  "slug": "kevin-durant",
+  "name": "Kevin Durant",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 208,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-kevin-durant",
+    "name": "Wikipedia — Kevin Durant",
+    "url": "https://en.wikipedia.org/wiki/Kevin_Durant",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Kevin Durant is listed at 208 cm, which is 6′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Kevin Durant Height in cm and Feet",
+   "description": "Kevin Durant is reported at 208 cm (6′ 10″). See the height in feet and inches, how it compares with other athletes, and add Kevin Durant to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-stephen-curry",
+  "slug": "stephen-curry",
+  "name": "Stephen Curry",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 188,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-stephen-curry",
+    "name": "Wikipedia — Stephen Curry",
+    "url": "https://en.wikipedia.org/wiki/Stephen_Curry",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Stephen Curry is listed at 188 cm, which is 6′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 188 cm he is short by NBA standards, which is part of why his shooting-led style was considered unusual when he entered the league."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Stephen Curry Height in cm and Feet",
+   "description": "Stephen Curry is reported at 188 cm (6′ 2″). See the height in feet and inches, how it compares with other athletes, and add Stephen Curry to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-giannis-antetokounmpo",
+  "slug": "giannis-antetokounmpo",
+  "name": "Giannis Antetokounmpo",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 211,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-giannis-antetokounmpo",
+    "name": "Wikipedia — Giannis Antetokounmpo",
+    "url": "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Giannis Antetokounmpo is listed at 211 cm, which is 6′ 11″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Giannis Antetokounmpo Height in cm and Feet",
+   "description": "Giannis Antetokounmpo is reported at 211 cm (6′ 11″). See the height in feet and inches, how it compares with other athletes, and add Giannis Antetokounmpo to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-yao-ming",
+  "slug": "yao-ming",
+  "name": "Yao Ming",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 229,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-yao-ming",
+    "name": "Wikipedia — Yao Ming",
+    "url": "https://en.wikipedia.org/wiki/Yao_Ming",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Yao Ming is listed at 229 cm, which is 7′ 6″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 229 cm he was the tallest player in the NBA during most of his career."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Yao Ming Height in cm and Feet",
+   "description": "Yao Ming is reported at 229 cm (7′ 6″). See the height in feet and inches, how it compares with other athletes, and add Yao Ming to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-magic-johnson",
+  "slug": "magic-johnson",
+  "name": "Magic Johnson",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 206,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-magic-johnson",
+    "name": "Wikipedia — Magic Johnson",
+    "url": "https://en.wikipedia.org/wiki/Magic_Johnson",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Magic Johnson is listed at 206 cm, which is 6′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Magic Johnson Height in cm and Feet",
+   "description": "Magic Johnson is reported at 206 cm (6′ 9″). See the height in feet and inches, how it compares with other athletes, and add Magic Johnson to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-larry-bird",
+  "slug": "larry-bird",
+  "name": "Larry Bird",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 206,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-larry-bird",
+    "name": "Wikipedia — Larry Bird",
+    "url": "https://en.wikipedia.org/wiki/Larry_Bird",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Larry Bird is listed at 206 cm, which is 6′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Larry Bird Height in cm and Feet",
+   "description": "Larry Bird is reported at 206 cm (6′ 9″). See the height in feet and inches, how it compares with other athletes, and add Larry Bird to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-wilt-chamberlain",
+  "slug": "wilt-chamberlain",
+  "name": "Wilt Chamberlain",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 216,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-wilt-chamberlain",
+    "name": "Wikipedia — Wilt Chamberlain",
+    "url": "https://en.wikipedia.org/wiki/Wilt_Chamberlain",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Wilt Chamberlain is listed at 216 cm, which is 7′ 1″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Wilt Chamberlain Height in cm and Feet",
+   "description": "Wilt Chamberlain is reported at 216 cm (7′ 1″). See the height in feet and inches, how it compares with other athletes, and add Wilt Chamberlain to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-kareem-abdul-jabbar",
+  "slug": "kareem-abdul-jabbar",
+  "name": "Kareem Abdul-Jabbar",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 218,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-kareem-abdul-jabbar",
+    "name": "Wikipedia — Kareem Abdul-Jabbar",
+    "url": "https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Kareem Abdul-Jabbar is listed at 218 cm, which is 7′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Kareem Abdul-Jabbar Height in cm and Feet",
+   "description": "Kareem Abdul-Jabbar is reported at 218 cm (7′ 2″). See the height in feet and inches, how it compares with other athletes, and add Kareem Abdul-Jabbar to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-tim-duncan",
+  "slug": "tim-duncan",
+  "name": "Tim Duncan",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 211,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-tim-duncan",
+    "name": "Wikipedia — Tim Duncan",
+    "url": "https://en.wikipedia.org/wiki/Tim_Duncan",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Tim Duncan is listed at 211 cm, which is 6′ 11″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Tim Duncan Height in cm and Feet",
+   "description": "Tim Duncan is reported at 211 cm (6′ 11″). See the height in feet and inches, how it compares with other athletes, and add Tim Duncan to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-dirk-nowitzki",
+  "slug": "dirk-nowitzki",
+  "name": "Dirk Nowitzki",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 213,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-dirk-nowitzki",
+    "name": "Wikipedia — Dirk Nowitzki",
+    "url": "https://en.wikipedia.org/wiki/Dirk_Nowitzki",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Dirk Nowitzki is listed at 213 cm, which is 7′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Dirk Nowitzki Height in cm and Feet",
+   "description": "Dirk Nowitzki is reported at 213 cm (7′ 0″). See the height in feet and inches, how it compares with other athletes, and add Dirk Nowitzki to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-russell-westbrook",
+  "slug": "russell-westbrook",
+  "name": "Russell Westbrook",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 191,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-russell-westbrook",
+    "name": "Wikipedia — Russell Westbrook",
+    "url": "https://en.wikipedia.org/wiki/Russell_Westbrook",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Russell Westbrook is listed at 191 cm, which is 6′ 3″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Russell Westbrook Height in cm and Feet",
+   "description": "Russell Westbrook is reported at 191 cm (6′ 3″). See the height in feet and inches, how it compares with other athletes, and add Russell Westbrook to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-james-harden",
+  "slug": "james-harden",
+  "name": "James Harden",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 196,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-james-harden",
+    "name": "Wikipedia — James Harden",
+    "url": "https://en.wikipedia.org/wiki/James_Harden",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "James Harden is listed at 196 cm, which is 6′ 5″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "James Harden Height in cm and Feet",
+   "description": "James Harden is reported at 196 cm (6′ 5″). See the height in feet and inches, how it compares with other athletes, and add James Harden to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-chris-paul",
+  "slug": "chris-paul",
+  "name": "Chris Paul",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 183,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-chris-paul",
+    "name": "Wikipedia — Chris Paul",
+    "url": "https://en.wikipedia.org/wiki/Chris_Paul",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Chris Paul is listed at 183 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Chris Paul Height in cm and Feet",
+   "description": "Chris Paul is reported at 183 cm (6′ 0″). See the height in feet and inches, how it compares with other athletes, and add Chris Paul to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-kyrie-irving",
+  "slug": "kyrie-irving",
+  "name": "Kyrie Irving",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 188,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-kyrie-irving",
+    "name": "Wikipedia — Kyrie Irving",
+    "url": "https://en.wikipedia.org/wiki/Kyrie_Irving",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Kyrie Irving is listed at 188 cm, which is 6′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Kyrie Irving Height in cm and Feet",
+   "description": "Kyrie Irving is reported at 188 cm (6′ 2″). See the height in feet and inches, how it compares with other athletes, and add Kyrie Irving to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-zion-williamson",
+  "slug": "zion-williamson",
+  "name": "Zion Williamson",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 198,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-zion-williamson",
+    "name": "Wikipedia — Zion Williamson",
+    "url": "https://en.wikipedia.org/wiki/Zion_Williamson",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Zion Williamson is listed at 198 cm, which is 6′ 6″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Zion Williamson Height in cm and Feet",
+   "description": "Zion Williamson is reported at 198 cm (6′ 6″). See the height in feet and inches, how it compares with other athletes, and add Zion Williamson to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-victor-wembanyama",
+  "slug": "victor-wembanyama",
+  "name": "Victor Wembanyama",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 224,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-victor-wembanyama",
+    "name": "Wikipedia — Victor Wembanyama",
+    "url": "https://en.wikipedia.org/wiki/Victor_Wembanyama",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Victor Wembanyama is listed at 224 cm, which is 7′ 4″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 224 cm he is among the tallest players ever drafted first overall, and he combines that height with an unusually long wingspan."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Victor Wembanyama Height in cm and Feet",
+   "description": "Victor Wembanyama is reported at 224 cm (7′ 4″). See the height in feet and inches, how it compares with other athletes, and add Victor Wembanyama to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-cristiano-ronaldo",
+  "slug": "cristiano-ronaldo",
+  "name": "Cristiano Ronaldo",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 187,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-cristiano-ronaldo",
+    "name": "Wikipedia — Cristiano Ronaldo",
+    "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Cristiano Ronaldo is listed at 187 cm, which is 6′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 187 cm he is tall for a winger, and his heading ability is often linked to that reach."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Cristiano Ronaldo Height in cm and Feet",
+   "description": "Cristiano Ronaldo is reported at 187 cm (6′ 2″). See the height in feet and inches, how it compares with other athletes, and add Cristiano Ronaldo to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-lionel-messi",
+  "slug": "lionel-messi",
+  "name": "Lionel Messi",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 170,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-lionel-messi",
+    "name": "Wikipedia — Lionel Messi",
+    "url": "https://en.wikipedia.org/wiki/Lionel_Messi",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Lionel Messi is listed at 170 cm, which is 5′ 7″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 170 cm he is 17 cm shorter than Cristiano Ronaldo, the comparison most often made about the two players."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Lionel Messi Height in cm and Feet",
+   "description": "Lionel Messi is reported at 170 cm (5′ 7″). See the height in feet and inches, how it compares with other athletes, and add Lionel Messi to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-neymar",
+  "slug": "neymar",
+  "name": "Neymar",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 175,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-neymar",
+    "name": "Wikipedia — Neymar",
+    "url": "https://en.wikipedia.org/wiki/Neymar",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Neymar is listed at 175 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Neymar Height in cm and Feet",
+   "description": "Neymar is reported at 175 cm (5′ 9″). See the height in feet and inches, how it compares with other athletes, and add Neymar to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-kylian-mbappe",
+  "slug": "kylian-mbappe",
+  "name": "Kylian Mbappe",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 178,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-kylian-mbappe",
+    "name": "Wikipedia — Kylian Mbappe",
+    "url": "https://en.wikipedia.org/wiki/Kylian_Mbappe",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Kylian Mbappe is listed at 178 cm, which is 5′ 10″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Kylian Mbappe Height in cm and Feet",
+   "description": "Kylian Mbappe is reported at 178 cm (5′ 10″). See the height in feet and inches, how it compares with other athletes, and add Kylian Mbappe to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-erling-haaland",
+  "slug": "erling-haaland",
+  "name": "Erling Haaland",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 195,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-erling-haaland",
+    "name": "Wikipedia — Erling Haaland",
+    "url": "https://en.wikipedia.org/wiki/Erling_Haaland",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Erling Haaland is listed at 195 cm, which is 6′ 5″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Erling Haaland Height in cm and Feet",
+   "description": "Erling Haaland is reported at 195 cm (6′ 5″). See the height in feet and inches, how it compares with other athletes, and add Erling Haaland to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-zlatan-ibrahimovic",
+  "slug": "zlatan-ibrahimovic",
+  "name": "Zlatan Ibrahimovic",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 195,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-zlatan-ibrahimovic",
+    "name": "Wikipedia — Zlatan Ibrahimovic",
+    "url": "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovic",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Zlatan Ibrahimovic is listed at 195 cm, which is 6′ 5″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Zlatan Ibrahimovic Height in cm and Feet",
+   "description": "Zlatan Ibrahimovic is reported at 195 cm (6′ 5″). See the height in feet and inches, how it compares with other athletes, and add Zlatan Ibrahimovic to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-david-beckham",
+  "slug": "david-beckham",
+  "name": "David Beckham",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 183,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-david-beckham",
+    "name": "Wikipedia — David Beckham",
+    "url": "https://en.wikipedia.org/wiki/David_Beckham",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "David Beckham is listed at 183 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "David Beckham Height in cm and Feet",
+   "description": "David Beckham is reported at 183 cm (6′ 0″). See the height in feet and inches, how it compares with other athletes, and add David Beckham to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-sergio-ramos",
+  "slug": "sergio-ramos",
+  "name": "Sergio Ramos",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 184,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-sergio-ramos",
+    "name": "Wikipedia — Sergio Ramos",
+    "url": "https://en.wikipedia.org/wiki/Sergio_Ramos",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Sergio Ramos is listed at 184 cm, which is 6′ 0″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Sergio Ramos Height in cm and Feet",
+   "description": "Sergio Ramos is reported at 184 cm (6′ 0″). See the height in feet and inches, how it compares with other athletes, and add Sergio Ramos to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-kevin-de-bruyne",
+  "slug": "kevin-de-bruyne",
+  "name": "Kevin De Bruyne",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 181,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-kevin-de-bruyne",
+    "name": "Wikipedia — Kevin De Bruyne",
+    "url": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Kevin De Bruyne is listed at 181 cm, which is 5′ 11″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Kevin De Bruyne Height in cm and Feet",
+   "description": "Kevin De Bruyne is reported at 181 cm (5′ 11″). See the height in feet and inches, how it compares with other athletes, and add Kevin De Bruyne to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-luka-modric",
+  "slug": "luka-modric",
+  "name": "Luka Modric",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 172,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-luka-modric",
+    "name": "Wikipedia — Luka Modric",
+    "url": "https://en.wikipedia.org/wiki/Luka_Modric",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Luka Modric is listed at 172 cm, which is 5′ 8″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Luka Modric Height in cm and Feet",
+   "description": "Luka Modric is reported at 172 cm (5′ 8″). See the height in feet and inches, how it compares with other athletes, and add Luka Modric to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-usain-bolt",
+  "slug": "usain-bolt",
+  "name": "Usain Bolt",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 195,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-usain-bolt",
+    "name": "Wikipedia — Usain Bolt",
+    "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Usain Bolt is listed at 195 cm, which is 6′ 5″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 195 cm he was tall for a sprinter, and his stride length was repeatedly cited as a reason for his 100 m and 200 m records."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Usain Bolt Height in cm and Feet",
+   "description": "Usain Bolt is reported at 195 cm (6′ 5″). See the height in feet and inches, how it compares with other athletes, and add Usain Bolt to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-michael-phelps",
+  "slug": "michael-phelps",
+  "name": "Michael Phelps",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 193,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-michael-phelps",
+    "name": "Wikipedia — Michael Phelps",
+    "url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Michael Phelps is listed at 193 cm, which is 6′ 4″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Michael Phelps Height in cm and Feet",
+   "description": "Michael Phelps is reported at 193 cm (6′ 4″). See the height in feet and inches, how it compares with other athletes, and add Michael Phelps to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-tiger-woods",
+  "slug": "tiger-woods",
+  "name": "Tiger Woods",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 185,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-tiger-woods",
+    "name": "Wikipedia — Tiger Woods",
+    "url": "https://en.wikipedia.org/wiki/Tiger_Woods",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Tiger Woods is listed at 185 cm, which is 6′ 1″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Tiger Woods Height in cm and Feet",
+   "description": "Tiger Woods is reported at 185 cm (6′ 1″). See the height in feet and inches, how it compares with other athletes, and add Tiger Woods to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-roger-federer",
+  "slug": "roger-federer",
+  "name": "Roger Federer",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 185,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-roger-federer",
+    "name": "Wikipedia — Roger Federer",
+    "url": "https://en.wikipedia.org/wiki/Roger_Federer",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Roger Federer is listed at 185 cm, which is 6′ 1″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Roger Federer Height in cm and Feet",
+   "description": "Roger Federer is reported at 185 cm (6′ 1″). See the height in feet and inches, how it compares with other athletes, and add Roger Federer to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-rafael-nadal",
+  "slug": "rafael-nadal",
+  "name": "Rafael Nadal",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 185,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-rafael-nadal",
+    "name": "Wikipedia — Rafael Nadal",
+    "url": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Rafael Nadal is listed at 185 cm, which is 6′ 1″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Rafael Nadal Height in cm and Feet",
+   "description": "Rafael Nadal is reported at 185 cm (6′ 1″). See the height in feet and inches, how it compares with other athletes, and add Rafael Nadal to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-novak-djokovic",
+  "slug": "novak-djokovic",
+  "name": "Novak Djokovic",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 188,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-novak-djokovic",
+    "name": "Wikipedia — Novak Djokovic",
+    "url": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Novak Djokovic is listed at 188 cm, which is 6′ 2″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Novak Djokovic Height in cm and Feet",
+   "description": "Novak Djokovic is reported at 188 cm (6′ 2″). See the height in feet and inches, how it compares with other athletes, and add Novak Djokovic to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-serena-williams",
+  "slug": "serena-williams",
+  "name": "Serena Williams",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 175,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-serena-williams",
+    "name": "Wikipedia — Serena Williams",
+    "url": "https://en.wikipedia.org/wiki/Serena_Williams",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Serena Williams is listed at 175 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 175 cm she was one of the taller players on the women's tour, and her serve speed is often attributed in part to that reach."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Serena Williams Height in cm and Feet",
+   "description": "Serena Williams is reported at 175 cm (5′ 9″). See the height in feet and inches, how it compares with other athletes, and add Serena Williams to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-simone-biles",
+  "slug": "simone-biles",
+  "name": "Simone Biles",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 142,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-simone-biles",
+    "name": "Wikipedia — Simone Biles",
+    "url": "https://en.wikipedia.org/wiki/Simone_Biles",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Simone Biles is listed at 142 cm, which is 4′ 8″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": [
+    "At 142 cm she is short even by gymnastics standards, which gives her a high power-to-weight ratio for tumbling."
+   ]
+  },
+  "seo": {
+   "indexable": true,
+   "title": "Simone Biles Height in cm and Feet",
+   "description": "Simone Biles is reported at 142 cm (4′ 8″). See the height in feet and inches, how it compares with other athletes, and add Simone Biles to the height comparison tool."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-conor-mcgregor",
+  "slug": "conor-mcgregor",
+  "name": "Conor McGregor",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 175,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-conor-mcgregor",
+    "name": "Wikipedia — Conor McGregor",
+    "url": "https://en.wikipedia.org/wiki/Conor_McGregor",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Conor McGregor is listed at 175 cm, which is 5′ 9″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Conor McGregor Height in cm and Feet",
+   "description": "Conor McGregor is reported at 175 cm (5′ 9″). See the height in feet and inches, how it compares with other athletes, and add Conor McGregor to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-floyd-mayweather",
+  "slug": "floyd-mayweather",
+  "name": "Floyd Mayweather",
+  "category": "person",
+  "subcategory": "athletes",
+  "silhouette": "human-male-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 173,
+    "unit": "cm",
+    "measurement_type": "reported"
+   }
+  ],
+  "sources": [
+   {
+    "id": "wiki-floyd-mayweather",
+    "name": "Wikipedia — Floyd Mayweather",
+    "url": "https://en.wikipedia.org/wiki/Floyd_Mayweather",
+    "accessed_at": "2026-12-11",
+    "source_type": "encyclopedia"
+   }
+  ],
+  "content": {
+   "summary": "Floyd Mayweather is listed at 173 cm, which is 5′ 8″. That figure is the height most commonly reported in reference sources rather than a laboratory measurement.",
+   "measurement_method": "Height is recorded as the figure most commonly reported in reference sources, without shoes. Reported heights for public figures are frequently self-reported or taken from agency profiles and can differ from a measured value by several centimetres. Add a custom subject if you have a verified measurement.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Floyd Mayweather Height in cm and Feet",
+   "description": "Floyd Mayweather is reported at 173 cm (5′ 8″). See the height in feet and inches, how it compares with other athletes, and add Floyd Mayweather to the height comparison tool."
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-average-adult-man",
+  "slug": "average-adult-man",
+  "name": "Average adult man",
+  "category": "person",
+  "subcategory": "reference",
+  "silhouette": "human-neutral-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 175,
+    "unit": "cm",
+    "measurement_type": "adult_mean"
+   }
+  ],
+  "sources": [
+   {
+    "id": "cdc-anthropometric",
+    "name": "CDC — Anthropometric Reference Data for Children and Adults: United States",
+    "url": "https://www.cdc.gov/nchs/data/series/sr_03/sr03_039.pdf",
+    "accessed_at": "2026-12-11",
+    "source_type": "official_record"
+   }
+  ],
+  "content": {
+   "summary": "A reference figure of 175 cm (5′ 9″) for a typical adult man, used to put other heights in context.",
+   "measurement_method": "Mean measured height of adults aged 20 and over in the United States, without shoes, from the CDC National Health and Nutrition Examination Survey anthropometric reference.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Average adult man Height Reference",
+   "description": "A 175 cm (5′ 9″) reference height for comparison."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ },
+ {
+  "id": "person-average-adult-woman",
+  "slug": "average-adult-woman",
+  "name": "Average adult woman",
+  "category": "person",
+  "subcategory": "reference",
+  "silhouette": "human-female-front",
+  "measurements": [
+   {
+    "dimension": "height",
+    "value": 162,
+    "unit": "cm",
+    "measurement_type": "adult_mean"
+   }
+  ],
+  "sources": [
+   {
+    "id": "cdc-anthropometric",
+    "name": "CDC — Anthropometric Reference Data for Children and Adults: United States",
+    "url": "https://www.cdc.gov/nchs/data/series/sr_03/sr03_039.pdf",
+    "accessed_at": "2026-12-11",
+    "source_type": "official_record"
+   }
+  ],
+  "content": {
+   "summary": "A reference figure of 162 cm (5′ 4″) for a typical adult man, used to put other heights in context.",
+   "measurement_method": "Mean measured height of adults aged 20 and over in the United States, without shoes, from the CDC National Health and Nutrition Examination Survey anthropometric reference.",
+   "facts": []
+  },
+  "seo": {
+   "indexable": false,
+   "title": "Average adult woman Height Reference",
+   "description": "A 162 cm (5′ 4″) reference height for comparison."
+  },
+  "status": "published",
+  "updated_at": "2026-12-11"
+ }
+]

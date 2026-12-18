@@ -1,0 +1,9 @@
+packages:
+  - "."
+
+# esbuild needs its postinstall step to unpack the native binary.
+onlyBuiltDependencies:
+  - esbuild
+
+# Keep a missing approval a warning rather than a hard install failure.
+strictDepBuilds: false

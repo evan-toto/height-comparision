@@ -1,0 +1,38 @@
+[
+ {
+  "slug": "actors",
+  "title": "Actors",
+  "category": "person",
+  "subcategory": "actors",
+  "heading": "Actor Heights",
+  "description": "Reported heights of well-known film and television actors, in centimetres and feet and inches.",
+  "intro": "Screen framing makes actors look taller or shorter than they are. This list uses the height most commonly reported in reference sources, so it is a reported figure rather than a measured one. Add any two actors to the comparison tool to see the real gap between them."
+ },
+ {
+  "slug": "singers",
+  "title": "Singers",
+  "category": "person",
+  "subcategory": "singers",
+  "heading": "Singer Heights",
+  "description": "Heights of pop, rock and R&B performers, with the numbers behind the stage presence.",
+  "intro": "Stage boots, platforms and camera angles change how tall a performer looks in concert. The figures here are the reported standing heights without shoes, which is the only fair basis for comparison."
+ },
+ {
+  "slug": "athletes",
+  "title": "Athletes",
+  "category": "person",
+  "subcategory": "athletes",
+  "heading": "Athlete Heights",
+  "description": "Heights of basketball, football, tennis and track athletes, where height is part of the job description.",
+  "intro": "In some sports height is a direct performance variable: basketball rosters list it, football scouts measure it, and gymnastics rewards a compact frame. These are the listed or officially recorded heights for each athlete."
+ },
+ {
+  "slug": "reference",
+  "title": "Reference heights",
+  "category": "person",
+  "subcategory": "reference",
+  "heading": "Reference Heights",
+  "description": "Average adult heights used as a baseline for comparisons.",
+  "intro": "A single height means little without a baseline. These reference figures come from national anthropometric surveys and are used across the site to anchor comparisons."
+ }
+]

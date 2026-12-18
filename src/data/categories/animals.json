@@ -1,0 +1,38 @@
+[
+ {
+  "slug": "mammals",
+  "title": "Mammals",
+  "category": "animal",
+  "subcategory": "mammals",
+  "heading": "Mammal Sizes",
+  "description": "Shoulder heights and body lengths of land mammals, from domestic cats to African elephants.",
+  "intro": "Land mammals are usually measured at the shoulder, because head height depends on posture. A bear on all fours and a bear standing upright are the same animal with two very different numbers, so every figure here states which measurement it uses."
+ },
+ {
+  "slug": "marine-animals",
+  "title": "Marine animals",
+  "category": "animal",
+  "subcategory": "marine-animals",
+  "heading": "Marine Animal Sizes",
+  "description": "Body lengths and wingspans of whales, sharks, dolphins and sea turtles.",
+  "intro": "Water supports weight, so marine animals grow far beyond what land allows. Most are measured as body length from snout to tail base, but rays are measured by wingspan and whales are often quoted as total length including the tail flukes."
+ },
+ {
+  "slug": "birds",
+  "title": "Birds",
+  "category": "animal",
+  "subcategory": "birds",
+  "heading": "Bird Sizes",
+  "description": "Standing heights and wingspans of the largest living birds.",
+  "intro": "Birds need two numbers, not one: how tall they stand and how wide they stretch. An ostrich is the tallest bird, while a wandering albatross has the widest wingspan — the two records belong to different species."
+ },
+ {
+  "slug": "reptiles",
+  "title": "Reptiles",
+  "category": "animal",
+  "subcategory": "reptiles",
+  "heading": "Reptile Sizes",
+  "description": "Total lengths of crocodiles, large lizards and constrictor snakes.",
+  "intro": "Reptile length is almost always quoted as total length including the tail, which can be half the animal. That makes crocodile and snake figures look much larger than a mammal of the same body size."
+ }
+]

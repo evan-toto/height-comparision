@@ -1,0 +1,11 @@
+[
+ {
+  "slug": "dinosaurs",
+  "title": "Dinosaurs",
+  "category": "dinosaur",
+  "subcategory": "dinosaurs",
+  "heading": "Dinosaur Sizes",
+  "description": "Estimated lengths, heights and masses of famous dinosaurs, with the uncertainty stated.",
+  "intro": "Every dinosaur size is an estimate built from a partial skeleton. Published figures differ between studies, so each entry gives a range as well as the figure used for comparison. Heights are measured at the hip unless the entry says otherwise."
+ }
+]

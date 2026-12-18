@@ -1,0 +1,422 @@
+[
+ {
+  "slug": "giraffe-vs-african-elephant",
+  "title": "Giraffe vs African Elephant: Shoulder Height Comparison",
+  "description": "Giraffe vs African Elephant compared at the shoulder and at full height. African Elephant measures 3.2 m at the shoulder against 3.0 m for the Giraffe — the elephant is 20 cm higher at the withers. Count the giraffe's neck, and its total height of 5.0 m is 1.7 m more than the elephant's roughly 3.3 m.",
+  "dimension": "shoulder_height",
+  "tool": "animals",
+  "subjects": [
+   "giraffe",
+   "african-elephant"
+  ],
+  "intro": "At the shoulder these two are almost level: an elephant's withers sit as high as a giraffe's. The giraffe only pulls ahead once its neck and head are counted, which is why total height and shoulder height tell two different stories.",
+  "takeaway": "African Elephant measures 3.2 m at the shoulder against 3.0 m for the Giraffe — the elephant is 20 cm higher at the withers. Count the giraffe's neck, and its total height of 5.0 m is 1.7 m more than the elephant's roughly 3.3 m.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "giraffe-vs-human",
+  "title": "Giraffe vs Average Adult Man: Height Comparison",
+  "description": "Giraffe vs Average adult man compared to scale on height. Giraffe stands 500 cm tall and Average adult man 175 cm — a difference of 325 cm, with Average adult man reaching 35% of Giraffe's height.",
+  "dimension": "height",
+  "tool": "animals",
+  "subjects": [
+   "giraffe",
+   "average-adult-man"
+  ],
+  "intro": "A giraffe's total standing height is measured to the top of the head, which makes this one of the few comparisons where an animal's headline height can be set directly against a person's.",
+  "takeaway": "Giraffe stands 500 cm tall and Average adult man 175 cm — a difference of 325 cm, with Average adult man reaching 35% of Giraffe's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "blue-whale-vs-african-elephant",
+  "title": "Blue Whale vs African Elephant: Body Length Comparison",
+  "description": "Blue Whale vs African Elephant compared to scale on body length. Blue Whale measures 24.0 m against 6.0 m for African Elephant — 18.0 m more, or 300% larger on this dimension.",
+  "dimension": "body_length",
+  "tool": "animals",
+  "subjects": [
+   "blue-whale",
+   "african-elephant"
+  ],
+  "intro": "This is a length comparison, not a mass one. The whale's 24 m body is roughly four times the elephant's, and the weight gap is far larger still.",
+  "takeaway": "Blue Whale measures 24.0 m against 6.0 m for African Elephant — 18.0 m more, or 300% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "lion-vs-tiger",
+  "title": "Lion vs Tiger: Shoulder Height Comparison",
+  "description": "Lion vs Tiger compared to scale on shoulder height. Lion measures 1.2 m against 1.0 m for Tiger — 0.2 m more, or 20% larger on this dimension.",
+  "dimension": "shoulder_height",
+  "tool": "animals",
+  "subjects": [
+   "lion",
+   "tiger"
+  ],
+  "intro": "The tiger is the heavier cat, but the lion is taller at the shoulder. Body length tells the opposite story, which is why this pair shows why one number is never enough.",
+  "takeaway": "Lion measures 1.2 m against 1.0 m for Tiger — 0.2 m more, or 20% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "polar-bear-vs-brown-bear",
+  "title": "Polar Bear vs Brown Bear: Shoulder Height Comparison",
+  "description": "Polar Bear vs Brown Bear compared to scale on shoulder height. Polar Bear measures 1.5 m against 1.3 m for Brown Bear — 0.2 m more, or 15% larger on this dimension.",
+  "dimension": "shoulder_height",
+  "tool": "animals",
+  "subjects": [
+   "polar-bear",
+   "brown-bear"
+  ],
+  "intro": "Both species can rear up past 2.5 m, but on all fours the polar bear stands around 20 cm taller at the shoulder and carries considerably more mass.",
+  "takeaway": "Polar Bear measures 1.5 m against 1.3 m for Brown Bear — 0.2 m more, or 15% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "great-white-shark-vs-orca",
+  "title": "Great White Shark vs Orca: Body Length Comparison",
+  "description": "Great White Shark vs Orca compared to scale on body length. Orca measures 8.0 m against 4.8 m for Great White Shark — 3.2 m more, or 67% larger on this dimension.",
+  "dimension": "body_length",
+  "tool": "animals",
+  "subjects": [
+   "great-white-shark",
+   "orca"
+  ],
+  "intro": "The orca is not just longer: it hunts in coordinated groups, and it is one of the few predators that will attack a great white.",
+  "takeaway": "Orca measures 8.0 m against 4.8 m for Great White Shark — 3.2 m more, or 67% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "ostrich-vs-human",
+  "title": "Ostrich vs Average Adult Man: Height Comparison",
+  "description": "Ostrich vs Average adult man compared to scale on height. Ostrich stands 250 cm tall and Average adult man 175 cm — a difference of 75 cm, with Average adult man reaching 70% of Ostrich's height.",
+  "dimension": "height",
+  "tool": "animals",
+  "subjects": [
+   "ostrich",
+   "average-adult-man"
+  ],
+  "intro": "The ostrich is the tallest living bird. At 2.5 m it stands above almost every professional basketball player, and only its small head hints at how light it is.",
+  "takeaway": "Ostrich stands 250 cm tall and Average adult man 175 cm — a difference of 75 cm, with Average adult man reaching 70% of Ostrich's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "emperor-penguin-vs-human",
+  "title": "Emperor Penguin vs Average Adult Man: Height Comparison",
+  "description": "Emperor Penguin vs Average adult man compared to scale on height. Average adult man stands 175 cm tall and Emperor Penguin 115 cm — a difference of 60 cm, with Emperor Penguin reaching 66% of Average adult man's height.",
+  "dimension": "height",
+  "tool": "animals",
+  "subjects": [
+   "emperor-penguin",
+   "average-adult-man"
+  ],
+  "intro": "Emperor penguins are the tallest of the penguin species, but at 1.15 m they still only reach the chest of an average adult.",
+  "takeaway": "Average adult man stands 175 cm tall and Emperor Penguin 115 cm — a difference of 60 cm, with Emperor Penguin reaching 66% of Average adult man's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "bald-eagle-vs-andean-condor",
+  "title": "Bald Eagle vs Andean Condor: Wingspan Comparison",
+  "description": "Bald Eagle vs Andean Condor compared to scale on wingspan. Andean Condor measures 3.1 m against 2.2 m for Bald Eagle — 0.9 m more, or 41% larger on this dimension.",
+  "dimension": "wingspan",
+  "tool": "animals",
+  "subjects": [
+   "bald-eagle",
+   "andean-condor"
+  ],
+  "intro": "Wingspan, not height, is the meaningful measure for birds of prey. The condor's span is nearly a metre wider than the bald eagle's.",
+  "takeaway": "Andean Condor measures 3.1 m against 2.2 m for Bald Eagle — 0.9 m more, or 41% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "wandering-albatross-vs-bald-eagle",
+  "title": "Wandering Albatross vs Bald Eagle: Wingspan Comparison",
+  "description": "Wandering Albatross vs Bald Eagle compared to scale on wingspan. Wandering Albatross measures 3.2 m against 2.2 m for Bald Eagle — 1.0 m more, or 45% larger on this dimension.",
+  "dimension": "wingspan",
+  "tool": "animals",
+  "subjects": [
+   "wandering-albatross",
+   "bald-eagle"
+  ],
+  "intro": "The wandering albatross has the largest wingspan of any living bird — wider than most people are tall.",
+  "takeaway": "Wandering Albatross measures 3.2 m against 2.2 m for Bald Eagle — 1.0 m more, or 45% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "moose-vs-horse",
+  "title": "Moose vs Horse: Shoulder Height Comparison",
+  "description": "Moose vs Horse compared to scale on shoulder height. Moose measures 2.0 m against 1.6 m for Horse — 0.4 m more, or 25% larger on this dimension.",
+  "dimension": "shoulder_height",
+  "tool": "animals",
+  "subjects": [
+   "moose",
+   "horse"
+  ],
+  "intro": "A moose is taller at the shoulder than a riding horse, before you count the antlers. It is the tallest living deer.",
+  "takeaway": "Moose measures 2.0 m against 1.6 m for Horse — 0.4 m more, or 25% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "red-kangaroo-vs-human",
+  "title": "Red Kangaroo vs Average Adult Man: Height Comparison",
+  "description": "Red Kangaroo vs Average adult man compared to scale on height. Average adult man stands 175 cm tall and Red Kangaroo 150 cm — a difference of 25 cm, with Red Kangaroo reaching 86% of Average adult man's height.",
+  "dimension": "height",
+  "tool": "animals",
+  "subjects": [
+   "red-kangaroo",
+   "average-adult-man"
+  ],
+  "intro": "Kangaroos are measured standing upright, so this comparison uses the same reference line as a human height.",
+  "takeaway": "Average adult man stands 175 cm tall and Red Kangaroo 150 cm — a difference of 25 cm, with Red Kangaroo reaching 86% of Average adult man's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "western-gorilla-vs-human",
+  "title": "Western Gorilla vs Average Adult Man: Height Comparison",
+  "description": "Western Gorilla vs Average adult man compared to scale on height. Average adult man stands 175 cm tall and Western Gorilla 170 cm — a difference of 5 cm, with Western Gorilla reaching 97% of Average adult man's height.",
+  "dimension": "height",
+  "tool": "animals",
+  "subjects": [
+   "western-gorilla",
+   "average-adult-man"
+  ],
+  "intro": "Standing upright, a male gorilla is close to an average adult man's height but several times his mass. On all fours its shoulder sits at about waist height.",
+  "takeaway": "Average adult man stands 175 cm tall and Western Gorilla 170 cm — a difference of 5 cm, with Western Gorilla reaching 97% of Average adult man's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "saltwater-crocodile-vs-komodo-dragon",
+  "title": "Saltwater Crocodile vs Komodo Dragon: Total Length Comparison",
+  "description": "Saltwater Crocodile vs Komodo Dragon compared to scale on total length. Saltwater Crocodile measures 6.0 m against 3.0 m for Komodo Dragon — 3.0 m more, or 100% larger on this dimension.",
+  "dimension": "total_length",
+  "tool": "animals",
+  "subjects": [
+   "saltwater-crocodile",
+   "komodo-dragon"
+  ],
+  "intro": "Total length includes the tail for both animals, and in a crocodile the tail is roughly half the body. Comparing body length instead would change the ratio considerably.",
+  "takeaway": "Saltwater Crocodile measures 6.0 m against 3.0 m for Komodo Dragon — 3.0 m more, or 100% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "tyrannosaurus-rex-vs-human",
+  "title": "Tyrannosaurus rex vs Average Adult Man: Height Comparison",
+  "description": "Tyrannosaurus rex vs Average adult man compared to scale on height. Tyrannosaurus rex stands 400 cm tall and Average adult man 175 cm — a difference of 225 cm, with Average adult man reaching 44% of Tyrannosaurus rex's height.",
+  "dimension": "height",
+  "tool": "animals",
+  "subjects": [
+   "tyrannosaurus-rex",
+   "average-adult-man"
+  ],
+  "intro": "T. rex is usually described by its 12 m length, but at the hip it stood about 4 m tall. This page puts that height directly against a person.",
+  "takeaway": "Tyrannosaurus rex stands 400 cm tall and Average adult man 175 cm — a difference of 225 cm, with Average adult man reaching 44% of Tyrannosaurus rex's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "brachiosaurus-vs-giraffe",
+  "title": "Brachiosaurus vs Giraffe: Height Comparison",
+  "description": "Brachiosaurus vs Giraffe compared to scale on height. Brachiosaurus stands 1300 cm tall and Giraffe 500 cm — a difference of 800 cm, with Giraffe reaching 38% of Brachiosaurus's height.",
+  "dimension": "height",
+  "tool": "animals",
+  "subjects": [
+   "brachiosaurus",
+   "giraffe"
+  ],
+  "intro": "The giraffe is the closest living analogue to a sauropod's browsing posture, and this page shows how much taller Brachiosaurus still was.",
+  "takeaway": "Brachiosaurus stands 1300 cm tall and Giraffe 500 cm — a difference of 800 cm, with Giraffe reaching 38% of Brachiosaurus's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "tyrannosaurus-rex-vs-african-elephant",
+  "title": "Tyrannosaurus rex vs African Elephant: Body Length Comparison",
+  "description": "Tyrannosaurus rex vs African Elephant compared to scale on body length. Tyrannosaurus rex measures 12.0 m against 6.0 m for African Elephant — 6.0 m more, or 100% larger on this dimension.",
+  "dimension": "body_length",
+  "tool": "animals",
+  "subjects": [
+   "tyrannosaurus-rex",
+   "african-elephant"
+  ],
+  "intro": "Both are measured nose to tail base. T. rex was about twice the length of an African elephant, though the elephant is heavier.",
+  "takeaway": "Tyrannosaurus rex measures 12.0 m against 6.0 m for African Elephant — 6.0 m more, or 100% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "velociraptor-vs-human",
+  "title": "Velociraptor vs Average Adult Man: Height Comparison",
+  "description": "Velociraptor vs Average adult man compared to scale on height. Average adult man stands 175 cm tall and Velociraptor 60 cm — a difference of 115 cm, with Velociraptor reaching 34% of Average adult man's height.",
+  "dimension": "height",
+  "tool": "animals",
+  "subjects": [
+   "velociraptor",
+   "average-adult-man"
+  ],
+  "intro": "Film versions are far larger than the fossil animal. A real Velociraptor stood about 60 cm at the hip — roughly knee height on an adult human.",
+  "takeaway": "Average adult man stands 175 cm tall and Velociraptor 60 cm — a difference of 115 cm, with Velociraptor reaching 34% of Average adult man's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "triceratops-vs-african-elephant",
+  "title": "Triceratops vs African Elephant: Body Length Comparison",
+  "description": "Triceratops vs African Elephant compared to scale on body length. Triceratops measures 8.0 m against 6.0 m for African Elephant — 2.0 m more, or 33% larger on this dimension.",
+  "dimension": "body_length",
+  "tool": "animals",
+  "subjects": [
+   "triceratops",
+   "african-elephant"
+  ],
+  "intro": "Triceratops was longer and heavier than a modern African elephant, and its skull alone could reach 2.5 m with the frill.",
+  "takeaway": "Triceratops measures 8.0 m against 6.0 m for African Elephant — 2.0 m more, or 33% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "blue-whale-vs-tyrannosaurus-rex",
+  "title": "Blue Whale vs Tyrannosaurus rex: Body Length Comparison",
+  "description": "Blue Whale vs Tyrannosaurus rex compared to scale on body length. Blue Whale measures 24.0 m against 12.0 m for Tyrannosaurus rex — 12.0 m more, or 100% larger on this dimension.",
+  "dimension": "body_length",
+  "tool": "animals",
+  "subjects": [
+   "blue-whale",
+   "tyrannosaurus-rex"
+  ],
+  "intro": "The largest animal that has ever lived against the most famous land predator: the whale is roughly twice as long and far heavier.",
+  "takeaway": "Blue Whale measures 24.0 m against 12.0 m for Tyrannosaurus rex — 12.0 m more, or 100% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "tom-cruise-vs-dwayne-johnson",
+  "title": "Tom Cruise vs Dwayne Johnson: Height Comparison",
+  "description": "Tom Cruise vs Dwayne Johnson compared to scale on height. Dwayne Johnson stands 196 cm tall and Tom Cruise 170 cm — a difference of 26 cm, with Tom Cruise reaching 87% of Dwayne Johnson's height.",
+  "dimension": "height",
+  "tool": "people",
+  "subjects": [
+   "tom-cruise",
+   "dwayne-johnson"
+  ],
+  "intro": "A 26 cm gap is enough to change how two people are framed together on camera, which is part of why this pairing is so widely searched.",
+  "takeaway": "Dwayne Johnson stands 196 cm tall and Tom Cruise 170 cm — a difference of 26 cm, with Tom Cruise reaching 87% of Dwayne Johnson's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "ariana-grande-vs-taylor-swift",
+  "title": "Ariana Grande vs Taylor Swift: Height Comparison",
+  "description": "Ariana Grande vs Taylor Swift compared to scale on height. Taylor Swift stands 180 cm tall and Ariana Grande 153 cm — a difference of 27 cm, with Ariana Grande reaching 85% of Taylor Swift's height.",
+  "dimension": "height",
+  "tool": "people",
+  "subjects": [
+   "ariana-grande",
+   "taylor-swift"
+  ],
+  "intro": "Both are listed at heights that put them at opposite ends of the pop-star range.",
+  "takeaway": "Taylor Swift stands 180 cm tall and Ariana Grande 153 cm — a difference of 27 cm, with Ariana Grande reaching 85% of Taylor Swift's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "lionel-messi-vs-cristiano-ronaldo",
+  "title": "Lionel Messi vs Cristiano Ronaldo: Height Comparison",
+  "description": "Lionel Messi vs Cristiano Ronaldo compared to scale on height. Cristiano Ronaldo stands 187 cm tall and Lionel Messi 170 cm — a difference of 17 cm, with Lionel Messi reaching 91% of Cristiano Ronaldo's height.",
+  "dimension": "height",
+  "tool": "people",
+  "subjects": [
+   "lionel-messi",
+   "cristiano-ronaldo"
+  ],
+  "intro": "The two most compared footballers of their generation differ by 17 cm, which shows up most clearly in aerial duels.",
+  "takeaway": "Cristiano Ronaldo stands 187 cm tall and Lionel Messi 170 cm — a difference of 17 cm, with Lionel Messi reaching 91% of Cristiano Ronaldo's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "shaquille-oneal-vs-tom-cruise",
+  "title": "Shaquille O'Neal vs Tom Cruise: Height Comparison",
+  "description": "Shaquille O'Neal vs Tom Cruise compared to scale on height. Shaquille O'Neal stands 216 cm tall and Tom Cruise 170 cm — a difference of 46 cm, with Tom Cruise reaching 79% of Shaquille O'Neal's height.",
+  "dimension": "height",
+  "tool": "people",
+  "subjects": [
+   "shaquille-o-neal",
+   "tom-cruise"
+  ],
+  "intro": "This is one of the largest gaps between two famous people on this site.",
+  "takeaway": "Shaquille O'Neal stands 216 cm tall and Tom Cruise 170 cm — a difference of 46 cm, with Tom Cruise reaching 79% of Shaquille O'Neal's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "simone-biles-vs-serena-williams",
+  "title": "Simone Biles vs Serena Williams: Height Comparison",
+  "description": "Simone Biles vs Serena Williams compared to scale on height. Serena Williams stands 175 cm tall and Simone Biles 142 cm — a difference of 33 cm, with Simone Biles reaching 81% of Serena Williams's height.",
+  "dimension": "height",
+  "tool": "people",
+  "subjects": [
+   "simone-biles",
+   "serena-williams"
+  ],
+  "intro": "Gymnastics rewards a compact frame; tennis rewards reach. The gap between these two champions illustrates both.",
+  "takeaway": "Serena Williams stands 175 cm tall and Simone Biles 142 cm — a difference of 33 cm, with Simone Biles reaching 81% of Serena Williams's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "yao-ming-vs-stephen-curry",
+  "title": "Yao Ming vs Stephen Curry: Height Comparison",
+  "description": "Yao Ming vs Stephen Curry compared to scale on height. Yao Ming stands 229 cm tall and Stephen Curry 188 cm — a difference of 41 cm, with Stephen Curry reaching 82% of Yao Ming's height.",
+  "dimension": "height",
+  "tool": "people",
+  "subjects": [
+   "yao-ming",
+   "stephen-curry"
+  ],
+  "intro": "Both played in the NBA, but the tallest player of his era stood well above one of the shortest stars of the modern game.",
+  "takeaway": "Yao Ming stands 229 cm tall and Stephen Curry 188 cm — a difference of 41 cm, with Stephen Curry reaching 82% of Yao Ming's height.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "giraffe-vs-polar-bear",
+  "title": "Giraffe vs Polar Bear: Shoulder Height Comparison",
+  "description": "Giraffe vs Polar Bear compared to scale on shoulder height. Giraffe measures 3.0 m against 1.5 m for Polar Bear — 1.5 m more, or 100% larger on this dimension.",
+  "dimension": "shoulder_height",
+  "tool": "animals",
+  "subjects": [
+   "giraffe",
+   "polar-bear"
+  ],
+  "intro": "Two of the largest land animals measured the same way. The giraffe's shoulder height is exactly twice the polar bear's.",
+  "takeaway": "Giraffe measures 3.0 m against 1.5 m for Polar Bear — 1.5 m more, or 100% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ },
+ {
+  "slug": "african-elephant-vs-white-rhinoceros",
+  "title": "African Elephant vs White Rhinoceros: Shoulder Height Comparison",
+  "description": "African Elephant vs White Rhinoceros compared to scale on shoulder height. African Elephant measures 3.2 m against 1.8 m for White Rhinoceros — 1.4 m more, or 78% larger on this dimension.",
+  "dimension": "shoulder_height",
+  "tool": "animals",
+  "subjects": [
+   "african-elephant",
+   "white-rhinoceros"
+  ],
+  "intro": "The two largest land animals after the giraffe, measured at the withers.",
+  "takeaway": "African Elephant measures 3.2 m against 1.8 m for White Rhinoceros — 1.4 m more, or 78% larger on this dimension.",
+  "indexable": true,
+  "updated_at": "2026-12-11"
+ }
+]
